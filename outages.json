@@ -94,10 +94,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134120000,
     "id": 2273104,
     "identifier": "228137",
-    "lastUpdatedTime": 1798051446000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.73274,
     "longitude": -122.33561,
     "numPeople": 1,
@@ -179,102 +179,6 @@
       "type": "polygon"
     },
     "startTime": 1797810269000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Tree/Vegetation",
-    "city": "North Seattle",
-    "etrTime": 1798112760000,
-    "id": 2273122,
-    "identifier": "228175",
-    "lastUpdatedTime": 1798102087000,
-    "latitude": 47.71781,
-    "longitude": -122.33778,
-    "numPeople": 9,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.33648,
-            47.71778
-          ],
-          [
-            -122.33658,
-            47.71755
-          ],
-          [
-            -122.33672,
-            47.71743
-          ],
-          [
-            -122.33724,
-            47.71725
-          ],
-          [
-            -122.33791,
-            47.71721
-          ],
-          [
-            -122.33861,
-            47.71742
-          ],
-          [
-            -122.33896,
-            47.71758
-          ],
-          [
-            -122.33907,
-            47.7177
-          ],
-          [
-            -122.33911,
-            47.71788
-          ],
-          [
-            -122.33906,
-            47.71803
-          ],
-          [
-            -122.33894,
-            47.71814
-          ],
-          [
-            -122.33827,
-            47.71838
-          ],
-          [
-            -122.33814,
-            47.71839
-          ],
-          [
-            -122.33668,
-            47.71818
-          ],
-          [
-            -122.33657,
-            47.71812
-          ],
-          [
-            -122.3365,
-            47.71802
-          ],
-          [
-            -122.33647,
-            47.7179
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797811856000,
     "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
@@ -466,10 +370,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798097400000,
+    "etrTime": 1798134120000,
     "id": 2273236,
     "identifier": "228333",
-    "lastUpdatedTime": 1798083006000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.77757,
     "longitude": -122.35841,
     "numPeople": 1,
@@ -558,10 +462,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134120000,
     "id": 2273243,
     "identifier": "228357",
-    "lastUpdatedTime": 1798053726000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.69418,
     "longitude": -122.30988,
     "numPeople": 1,
@@ -648,107 +552,12 @@
     "title": "Outage"
   },
   {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2273261,
-    "identifier": "228394",
-    "lastUpdatedTime": 1798063807000,
-    "latitude": 47.72766,
-    "longitude": -122.33243,
-    "numPeople": 7,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.3321,
-            47.72827
-          ],
-          [
-            -122.33151,
-            47.72723
-          ],
-          [
-            -122.33151,
-            47.72711
-          ],
-          [
-            -122.33154,
-            47.72699
-          ],
-          [
-            -122.33163,
-            47.7269
-          ],
-          [
-            -122.33174,
-            47.72684
-          ],
-          [
-            -122.33194,
-            47.72686
-          ],
-          [
-            -122.33315,
-            47.72739
-          ],
-          [
-            -122.33325,
-            47.72747
-          ],
-          [
-            -122.33332,
-            47.7276
-          ],
-          [
-            -122.33332,
-            47.72772
-          ],
-          [
-            -122.33328,
-            47.72783
-          ],
-          [
-            -122.33291,
-            47.72835
-          ],
-          [
-            -122.33282,
-            47.72843
-          ],
-          [
-            -122.33266,
-            47.72847
-          ],
-          [
-            -122.33231,
-            47.72842
-          ],
-          [
-            -122.33218,
-            47.72836
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797819588000,
-    "state": "WA",
-    "title": "Outage"
-  },
-  {
     "cause": "Tree/Vegetation",
     "city": "North Seattle",
-    "etrTime": 1798099140000,
+    "etrTime": 1798134120000,
     "id": 2273262,
     "identifier": "228393",
-    "lastUpdatedTime": 1798083246000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.72401,
     "longitude": -122.28791,
     "numPeople": 1,
@@ -835,104 +644,12 @@
     "title": "Outage"
   },
   {
-    "cause": "Tree/Vegetation",
-    "city": "North Seattle",
-    "etrTime": 1798081200000,
-    "id": 2273266,
-    "identifier": "228403",
-    "lastUpdatedTime": 1798081926000,
-    "latitude": 47.76989,
-    "longitude": -122.35026,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.35005,
-            47.76963
-          ],
-          [
-            -122.35016,
-            47.76957
-          ],
-          [
-            -122.35028,
-            47.76956
-          ],
-          [
-            -122.3504,
-            47.76959
-          ],
-          [
-            -122.35052,
-            47.76967
-          ],
-          [
-            -122.35059,
-            47.76977
-          ],
-          [
-            -122.35061,
-            47.76989
-          ],
-          [
-            -122.35059,
-            47.77001
-          ],
-          [
-            -122.35052,
-            47.77012
-          ],
-          [
-            -122.35038,
-            47.77021
-          ],
-          [
-            -122.35026,
-            47.77023
-          ],
-          [
-            -122.35014,
-            47.77021
-          ],
-          [
-            -122.35,
-            47.77012
-          ],
-          [
-            -122.34993,
-            47.77001
-          ],
-          [
-            -122.34991,
-            47.76987
-          ],
-          [
-            -122.34995,
-            47.76974
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797819876000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134120000,
     "id": 2273284,
     "identifier": "228428",
-    "lastUpdatedTime": 1798026006000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.75381,
     "longitude": -122.32912,
     "numPeople": 1,
@@ -1021,10 +738,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134120000,
     "id": 2273345,
     "identifier": "228499",
-    "lastUpdatedTime": 1798052647000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.68729,
     "longitude": -122.29096,
     "numPeople": 1,
@@ -1113,194 +830,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097400000,
-    "id": 2273366,
-    "identifier": "228530",
-    "lastUpdatedTime": 1798083006000,
-    "latitude": 47.49798,
-    "longitude": -122.32703,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.32682,
-            47.49772
-          ],
-          [
-            -122.32693,
-            47.49766
-          ],
-          [
-            -122.32705,
-            47.49764
-          ],
-          [
-            -122.32717,
-            47.49767
-          ],
-          [
-            -122.32729,
-            47.49776
-          ],
-          [
-            -122.32736,
-            47.49786
-          ],
-          [
-            -122.32738,
-            47.49798
-          ],
-          [
-            -122.32736,
-            47.4981
-          ],
-          [
-            -122.32729,
-            47.4982
-          ],
-          [
-            -122.32715,
-            47.49829
-          ],
-          [
-            -122.32703,
-            47.49832
-          ],
-          [
-            -122.32691,
-            47.49829
-          ],
-          [
-            -122.32677,
-            47.4982
-          ],
-          [
-            -122.3267,
-            47.4981
-          ],
-          [
-            -122.32668,
-            47.49796
-          ],
-          [
-            -122.32672,
-            47.49782
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797821675000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798097400000,
-    "id": 2273377,
-    "identifier": "228554",
-    "lastUpdatedTime": 1798083126000,
-    "latitude": 47.7167,
-    "longitude": -122.32167,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.32156,
-            47.71648
-          ],
-          [
-            -122.32167,
-            47.71642
-          ],
-          [
-            -122.32179,
-            47.7164
-          ],
-          [
-            -122.32191,
-            47.71644
-          ],
-          [
-            -122.32203,
-            47.71652
-          ],
-          [
-            -122.3221,
-            47.71662
-          ],
-          [
-            -122.32212,
-            47.71674
-          ],
-          [
-            -122.3221,
-            47.71686
-          ],
-          [
-            -122.32203,
-            47.71696
-          ],
-          [
-            -122.32189,
-            47.71706
-          ],
-          [
-            -122.32177,
-            47.71708
-          ],
-          [
-            -122.32165,
-            47.71706
-          ],
-          [
-            -122.32151,
-            47.71696
-          ],
-          [
-            -122.32145,
-            47.71686
-          ],
-          [
-            -122.32142,
-            47.71672
-          ],
-          [
-            -122.32146,
-            47.71658
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797822477000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798095600000,
+    "etrTime": 1798127760000,
     "id": 2273390,
     "identifier": "228586",
-    "lastUpdatedTime": 1798082886000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.51086,
     "longitude": -122.37473,
     "numPeople": 1,
@@ -1389,10 +922,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097400000,
+    "etrTime": 1798134300000,
     "id": 2273401,
     "identifier": "228611",
-    "lastUpdatedTime": 1798083126000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.49658,
     "longitude": -122.28235,
     "numPeople": 1,
@@ -1481,10 +1014,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134120000,
     "id": 2273402,
     "identifier": "228610",
-    "lastUpdatedTime": 1798051446000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.73274,
     "longitude": -122.33815,
     "numPeople": 1,
@@ -1573,10 +1106,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097400000,
+    "etrTime": 1798134300000,
     "id": 2273404,
     "identifier": "228612",
-    "lastUpdatedTime": 1798083006000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.50381,
     "longitude": -122.2672,
     "numPeople": 1,
@@ -1665,10 +1198,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798097880000,
+    "etrTime": 1798134120000,
     "id": 2273408,
     "identifier": "228626",
-    "lastUpdatedTime": 1798083605000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.63281,
     "longitude": -122.28294,
     "numPeople": 1,
@@ -1848,10 +1381,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134120000,
     "id": 2273418,
     "identifier": "228651",
-    "lastUpdatedTime": 1798053726000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.65898,
     "longitude": -122.28013,
     "numPeople": 1,
@@ -2031,10 +1564,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798097520000,
+    "etrTime": 1798134120000,
     "id": 2273430,
     "identifier": "228672",
-    "lastUpdatedTime": 1798083246000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.75142,
     "longitude": -122.3145,
     "numPeople": 1,
@@ -2123,10 +1656,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097940000,
+    "etrTime": 1798134300000,
     "id": 2273444,
     "identifier": "228696",
-    "lastUpdatedTime": 1798083605000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.4624,
     "longitude": -122.27463,
     "numPeople": 1,
@@ -2215,10 +1748,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097400000,
+    "etrTime": 1798127760000,
     "id": 2273452,
     "identifier": "228712",
-    "lastUpdatedTime": 1798083006000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.50604,
     "longitude": -122.33483,
     "numPeople": 1,
@@ -2398,10 +1931,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097520000,
+    "etrTime": 1798127760000,
     "id": 2273455,
     "identifier": "228723",
-    "lastUpdatedTime": 1798083246000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.48727,
     "longitude": -122.33495,
     "numPeople": 1,
@@ -2490,10 +2023,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798095600000,
+    "etrTime": 1798127760000,
     "id": 2273456,
     "identifier": "228730",
-    "lastUpdatedTime": 1798082886000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.51127,
     "longitude": -122.37459,
     "numPeople": 1,
@@ -2582,102 +2115,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097400000,
-    "id": 2273458,
-    "identifier": "228732",
-    "lastUpdatedTime": 1798083006000,
-    "latitude": 47.50562,
-    "longitude": -122.25876,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.25839,
-            47.50529
-          ],
-          [
-            -122.2585,
-            47.50523
-          ],
-          [
-            -122.25863,
-            47.50522
-          ],
-          [
-            -122.25874,
-            47.50525
-          ],
-          [
-            -122.25886,
-            47.50533
-          ],
-          [
-            -122.25893,
-            47.50543
-          ],
-          [
-            -122.25896,
-            47.50555
-          ],
-          [
-            -122.25893,
-            47.50567
-          ],
-          [
-            -122.25886,
-            47.50578
-          ],
-          [
-            -122.25873,
-            47.50587
-          ],
-          [
-            -122.2586,
-            47.50589
-          ],
-          [
-            -122.25848,
-            47.50587
-          ],
-          [
-            -122.25835,
-            47.50578
-          ],
-          [
-            -122.25828,
-            47.50567
-          ],
-          [
-            -122.25826,
-            47.50553
-          ],
-          [
-            -122.2583,
-            47.5054
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797826063000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798113600000,
+    "etrTime": 1798134300000,
     "id": 2273461,
     "identifier": "228737",
-    "lastUpdatedTime": 1798103406000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.47592,
     "longitude": -122.29164,
     "numPeople": 1,
@@ -2766,10 +2207,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798095600000,
+    "etrTime": 1798134300000,
     "id": 2273463,
     "identifier": "228743",
-    "lastUpdatedTime": 1798082886000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.50713,
     "longitude": -122.26158,
     "numPeople": 1,
@@ -2858,10 +2299,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798131600000,
     "id": 2273464,
     "identifier": "228745",
-    "lastUpdatedTime": 1798052286000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.75122,
     "longitude": -122.32555,
     "numPeople": 1,
@@ -2950,102 +2391,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
-    "id": 2273471,
-    "identifier": "228762",
-    "lastUpdatedTime": 1798052046000,
-    "latitude": 47.77247,
-    "longitude": -122.35416,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.35405,
-            47.77225
-          ],
-          [
-            -122.35416,
-            47.77218
-          ],
-          [
-            -122.35428,
-            47.77217
-          ],
-          [
-            -122.3544,
-            47.7722
-          ],
-          [
-            -122.35452,
-            47.77228
-          ],
-          [
-            -122.35459,
-            47.77239
-          ],
-          [
-            -122.35461,
-            47.77251
-          ],
-          [
-            -122.35459,
-            47.77263
-          ],
-          [
-            -122.35452,
-            47.77273
-          ],
-          [
-            -122.35438,
-            47.77282
-          ],
-          [
-            -122.35426,
-            47.77285
-          ],
-          [
-            -122.35414,
-            47.77282
-          ],
-          [
-            -122.354,
-            47.77273
-          ],
-          [
-            -122.35393,
-            47.77263
-          ],
-          [
-            -122.35391,
-            47.77249
-          ],
-          [
-            -122.35395,
-            47.77235
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797826657000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134120000,
     "id": 2273473,
     "identifier": "228763",
-    "lastUpdatedTime": 1798051446000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.73276,
     "longitude": -122.33995,
     "numPeople": 1,
@@ -3134,10 +2483,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134120000,
     "id": 2273474,
     "identifier": "228767",
-    "lastUpdatedTime": 1798052167000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.72911,
     "longitude": -122.32735,
     "numPeople": 1,
@@ -3501,10 +2850,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798113600000,
+    "etrTime": 1798134300000,
     "id": 2273483,
     "identifier": "228785",
-    "lastUpdatedTime": 1798103406000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.48382,
     "longitude": -122.29615,
     "numPeople": 1,
@@ -3593,10 +2942,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134300000,
     "id": 2273484,
     "identifier": "228791",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.4941,
     "longitude": -122.24498,
     "numPeople": 1,
@@ -3685,10 +3034,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097940000,
+    "etrTime": 1798134300000,
     "id": 2273486,
     "identifier": "228789",
-    "lastUpdatedTime": 1798083605000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.46111,
     "longitude": -122.2694,
     "numPeople": 1,
@@ -3777,10 +3126,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097400000,
+    "etrTime": 1798134300000,
     "id": 2273490,
     "identifier": "228793",
-    "lastUpdatedTime": 1798083126000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.49357,
     "longitude": -122.24643,
     "numPeople": 1,
@@ -3862,98 +3211,6 @@
       "type": "polygon"
     },
     "startTime": 1797827411000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Tree/Vegetation",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2273494,
-    "identifier": "228806",
-    "lastUpdatedTime": 1798063687000,
-    "latitude": 47.77698,
-    "longitude": -122.28833,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.28811,
-            47.77672
-          ],
-          [
-            -122.28822,
-            47.77666
-          ],
-          [
-            -122.28834,
-            47.77664
-          ],
-          [
-            -122.28846,
-            47.77667
-          ],
-          [
-            -122.28858,
-            47.77676
-          ],
-          [
-            -122.28865,
-            47.77686
-          ],
-          [
-            -122.28867,
-            47.77698
-          ],
-          [
-            -122.28865,
-            47.7771
-          ],
-          [
-            -122.28858,
-            47.7772
-          ],
-          [
-            -122.28844,
-            47.77729
-          ],
-          [
-            -122.28832,
-            47.77732
-          ],
-          [
-            -122.2882,
-            47.77729
-          ],
-          [
-            -122.28806,
-            47.7772
-          ],
-          [
-            -122.288,
-            47.7771
-          ],
-          [
-            -122.28797,
-            47.77696
-          ],
-          [
-            -122.28801,
-            47.77682
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797827887000,
     "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
@@ -4052,135 +3309,11 @@
   },
   {
     "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2273502,
-    "identifier": "228821",
-    "lastUpdatedTime": 1798096565000,
-    "latitude": 47.76232,
-    "longitude": -122.34045,
-    "numPeople": 18,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.34069,
-            47.76147
-          ],
-          [
-            -122.34107,
-            47.76158
-          ],
-          [
-            -122.34116,
-            47.76165
-          ],
-          [
-            -122.34123,
-            47.76176
-          ],
-          [
-            -122.34124,
-            47.76187
-          ],
-          [
-            -122.34146,
-            47.76187
-          ],
-          [
-            -122.34163,
-            47.76194
-          ],
-          [
-            -122.34171,
-            47.76203
-          ],
-          [
-            -122.34175,
-            47.76215
-          ],
-          [
-            -122.34175,
-            47.76227
-          ],
-          [
-            -122.34169,
-            47.76238
-          ],
-          [
-            -122.34087,
-            47.76293
-          ],
-          [
-            -122.34024,
-            47.76333
-          ],
-          [
-            -122.34012,
-            47.76335
-          ],
-          [
-            -122.33998,
-            47.76332
-          ],
-          [
-            -122.33986,
-            47.76321
-          ],
-          [
-            -122.33934,
-            47.76241
-          ],
-          [
-            -122.33931,
-            47.76227
-          ],
-          [
-            -122.33934,
-            47.76213
-          ],
-          [
-            -122.33951,
-            47.76198
-          ],
-          [
-            -122.33963,
-            47.76194
-          ],
-          [
-            -122.33963,
-            47.76194
-          ],
-          [
-            -122.33988,
-            47.7616
-          ],
-          [
-            -122.34002,
-            47.76152
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797828381000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134300000,
     "id": 2273503,
     "identifier": "228820",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.47818,
     "longitude": -122.28898,
     "numPeople": 1,
@@ -4269,10 +3402,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134300000,
     "id": 2273505,
     "identifier": "228831",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.46176,
     "longitude": -122.28004,
     "numPeople": 1,
@@ -4361,10 +3494,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798097520000,
+    "etrTime": 1798134120000,
     "id": 2273510,
     "identifier": "228845",
-    "lastUpdatedTime": 1798083246000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.69695,
     "longitude": -122.3135,
     "numPeople": 1,
@@ -4453,10 +3586,10 @@
   {
     "cause": "Tree/Vegetation",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134120000,
     "id": 2273515,
     "identifier": "228855",
-    "lastUpdatedTime": 1798101849000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.6893,
     "longitude": -122.29348,
     "numPeople": 1,
@@ -4548,7 +3681,7 @@
     "etrTime": 1798142400000,
     "id": 2273517,
     "identifier": "228858",
-    "lastUpdatedTime": 1798063807000,
+    "lastUpdatedTime": 1798112526000,
     "latitude": 47.71884,
     "longitude": -122.33193,
     "numPeople": 6,
@@ -4556,64 +3689,6 @@
       "hasM": false,
       "hasZ": false,
       "rings": [
-        [
-          [
-            -122.33125,
-            47.71877
-          ],
-          [
-            -122.3309,
-            47.71896
-          ],
-          [
-            -122.33076,
-            47.71896
-          ],
-          [
-            -122.33062,
-            47.71888
-          ],
-          [
-            -122.33053,
-            47.71871
-          ],
-          [
-            -122.33053,
-            47.71837
-          ],
-          [
-            -122.33055,
-            47.71825
-          ],
-          [
-            -122.33062,
-            47.71814
-          ],
-          [
-            -122.33076,
-            47.71806
-          ],
-          [
-            -122.3309,
-            47.71806
-          ],
-          [
-            -122.33131,
-            47.71828
-          ],
-          [
-            -122.33138,
-            47.7184
-          ],
-          [
-            -122.3314,
-            47.71854
-          ],
-          [
-            -122.33135,
-            47.71867
-          ]
-        ],
         [
           [
             -122.33152,
@@ -4675,6 +3750,64 @@
             -122.33143,
             47.71875
           ]
+        ],
+        [
+          [
+            -122.33125,
+            47.71877
+          ],
+          [
+            -122.3309,
+            47.71896
+          ],
+          [
+            -122.33076,
+            47.71896
+          ],
+          [
+            -122.33062,
+            47.71888
+          ],
+          [
+            -122.33053,
+            47.71871
+          ],
+          [
+            -122.33053,
+            47.71837
+          ],
+          [
+            -122.33055,
+            47.71825
+          ],
+          [
+            -122.33062,
+            47.71814
+          ],
+          [
+            -122.33076,
+            47.71806
+          ],
+          [
+            -122.3309,
+            47.71806
+          ],
+          [
+            -122.33131,
+            47.71828
+          ],
+          [
+            -122.33138,
+            47.7184
+          ],
+          [
+            -122.3314,
+            47.71854
+          ],
+          [
+            -122.33135,
+            47.71867
+          ]
         ]
       ],
       "spatialReference": {
@@ -4685,15 +3818,16 @@
     },
     "startTime": 1797830059000,
     "state": "WA",
+    "status": "Dispatched",
     "title": "Outage"
   },
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097520000,
+    "etrTime": 1798134300000,
     "id": 2273520,
     "identifier": "228860",
-    "lastUpdatedTime": 1798083246000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.48855,
     "longitude": -122.23807,
     "numPeople": 1,
@@ -4782,10 +3916,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134300000,
     "id": 2273526,
     "identifier": "228872",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.50058,
     "longitude": -122.26104,
     "numPeople": 1,
@@ -4874,10 +4008,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798110000000,
+    "etrTime": 1798134120000,
     "id": 2273530,
     "identifier": "228880",
-    "lastUpdatedTime": 1798104246000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.72304,
     "longitude": -122.33842,
     "numPeople": 1,
@@ -4966,10 +4100,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134300000,
     "id": 2273538,
     "identifier": "228903",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.49502,
     "longitude": -122.2459,
     "numPeople": 1,
@@ -5058,10 +4192,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134120000,
     "id": 2273546,
     "identifier": "228919",
-    "lastUpdatedTime": 1798054207000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.64194,
     "longitude": -122.29997,
     "numPeople": 1,
@@ -5150,10 +4284,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097400000,
+    "etrTime": 1798134300000,
     "id": 2273555,
     "identifier": "228944",
-    "lastUpdatedTime": 1798083006000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.49751,
     "longitude": -122.32703,
     "numPeople": 1,
@@ -5242,10 +4376,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134300000,
     "id": 2273566,
     "identifier": "228974",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.48915,
     "longitude": -122.23895,
     "numPeople": 1,
@@ -5334,10 +4468,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097940000,
+    "etrTime": 1798127760000,
     "id": 2273591,
     "identifier": "229012",
-    "lastUpdatedTime": 1798083605000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.45951,
     "longitude": -122.34609,
     "numPeople": 1,
@@ -5421,93 +4555,6 @@
     "startTime": 1797848047000,
     "state": "WA",
     "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2273627,
-    "identifier": "229054",
-    "lastUpdatedTime": 1798063807000,
-    "latitude": 47.76468,
-    "longitude": -122.31254,
-    "numPeople": 7,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.31225,
-            47.76406
-          ],
-          [
-            -122.31295,
-            47.76415
-          ],
-          [
-            -122.31306,
-            47.7642
-          ],
-          [
-            -122.31314,
-            47.76429
-          ],
-          [
-            -122.31325,
-            47.76453
-          ],
-          [
-            -122.31325,
-            47.76468
-          ],
-          [
-            -122.31309,
-            47.76517
-          ],
-          [
-            -122.31296,
-            47.76532
-          ],
-          [
-            -122.31285,
-            47.76536
-          ],
-          [
-            -122.3127,
-            47.76535
-          ],
-          [
-            -122.31196,
-            47.76506
-          ],
-          [
-            -122.31183,
-            47.76494
-          ],
-          [
-            -122.31179,
-            47.76474
-          ],
-          [
-            -122.31193,
-            47.76423
-          ],
-          [
-            -122.31205,
-            47.7641
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797853942000,
-    "state": "WA",
     "title": "Outage"
   },
   {
@@ -5608,7 +4655,7 @@
     "etrTime": 1798142400000,
     "id": 2273723,
     "identifier": "229110",
-    "lastUpdatedTime": 1798063807000,
+    "lastUpdatedTime": 1798127649000,
     "latitude": 47.76104,
     "longitude": -122.27973,
     "numPeople": 4,
@@ -5683,15 +4730,16 @@
     },
     "startTime": 1797862620000,
     "state": "WA",
+    "status": "Dispatched",
     "title": "Outage"
   },
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798127760000,
     "id": 2273748,
     "identifier": "229125",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.45315,
     "longitude": -122.37193,
     "numPeople": 1,
@@ -5780,10 +4828,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097520000,
+    "etrTime": 1798134300000,
     "id": 2273754,
     "identifier": "229135",
-    "lastUpdatedTime": 1798083246000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.48936,
     "longitude": -122.31993,
     "numPeople": 1,
@@ -5963,10 +5011,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097400000,
+    "etrTime": 1798134300000,
     "id": 2273769,
     "identifier": "229144",
-    "lastUpdatedTime": 1798083006000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.5051,
     "longitude": -122.33209,
     "numPeople": 1,
@@ -6054,94 +5102,11 @@
   },
   {
     "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2273789,
-    "identifier": "229160",
-    "lastUpdatedTime": 1798063807000,
-    "latitude": 47.74857,
-    "longitude": -122.35408,
-    "numPeople": 7,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.35481,
-            47.74959
-          ],
-          [
-            -122.35289,
-            47.74831
-          ],
-          [
-            -122.35282,
-            47.74821
-          ],
-          [
-            -122.35279,
-            47.74809
-          ],
-          [
-            -122.3528,
-            47.74797
-          ],
-          [
-            -122.35287,
-            47.74786
-          ],
-          [
-            -122.35298,
-            47.74778
-          ],
-          [
-            -122.35312,
-            47.74776
-          ],
-          [
-            -122.35418,
-            47.74784
-          ],
-          [
-            -122.35435,
-            47.74792
-          ],
-          [
-            -122.35529,
-            47.74925
-          ],
-          [
-            -122.35528,
-            47.74943
-          ],
-          [
-            -122.35516,
-            47.74959
-          ],
-          [
-            -122.35498,
-            47.74965
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797866646000,
-    "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798113600000,
+    "etrTime": 1798134300000,
     "id": 2273807,
     "identifier": "229175",
-    "lastUpdatedTime": 1798103406000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.4711,
     "longitude": -122.29003,
     "numPeople": 1,
@@ -6322,102 +5287,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
-    "id": 2273830,
-    "identifier": "229201",
-    "lastUpdatedTime": 1798045686000,
-    "latitude": 47.48108,
-    "longitude": -122.32104,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.32088,
-            47.48083
-          ],
-          [
-            -122.32099,
-            47.48077
-          ],
-          [
-            -122.32111,
-            47.48076
-          ],
-          [
-            -122.32123,
-            47.48079
-          ],
-          [
-            -122.32135,
-            47.48087
-          ],
-          [
-            -122.32142,
-            47.48097
-          ],
-          [
-            -122.32144,
-            47.4811
-          ],
-          [
-            -122.32142,
-            47.48122
-          ],
-          [
-            -122.32135,
-            47.48132
-          ],
-          [
-            -122.32121,
-            47.48141
-          ],
-          [
-            -122.32109,
-            47.48143
-          ],
-          [
-            -122.32097,
-            47.48141
-          ],
-          [
-            -122.32083,
-            47.48132
-          ],
-          [
-            -122.32076,
-            47.48122
-          ],
-          [
-            -122.32074,
-            47.48107
-          ],
-          [
-            -122.32078,
-            47.48094
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797868823000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798127760000,
     "id": 2273831,
     "identifier": "229206",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.53056,
     "longitude": -122.37016,
     "numPeople": 1,
@@ -6506,10 +5379,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798127760000,
     "id": 2273845,
     "identifier": "229225",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.45283,
     "longitude": -122.373,
     "numPeople": 1,
@@ -6598,10 +5471,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798084800000,
+    "etrTime": 1798134120000,
     "id": 2273847,
     "identifier": "229229",
-    "lastUpdatedTime": 1798051926000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.76562,
     "longitude": -122.33665,
     "numPeople": 1,
@@ -6690,10 +5563,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798127760000,
     "id": 2273849,
     "identifier": "229233",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.49549,
     "longitude": -122.34158,
     "numPeople": 1,
@@ -6872,98 +5745,6 @@
   },
   {
     "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798081200000,
-    "id": 2273881,
-    "identifier": "229266",
-    "lastUpdatedTime": 1798045686000,
-    "latitude": 47.47932,
-    "longitude": -122.32163,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.32147,
-            47.47908
-          ],
-          [
-            -122.32158,
-            47.47902
-          ],
-          [
-            -122.3217,
-            47.47901
-          ],
-          [
-            -122.32182,
-            47.47904
-          ],
-          [
-            -122.32194,
-            47.47912
-          ],
-          [
-            -122.32201,
-            47.47922
-          ],
-          [
-            -122.32203,
-            47.47934
-          ],
-          [
-            -122.32201,
-            47.47946
-          ],
-          [
-            -122.32194,
-            47.47957
-          ],
-          [
-            -122.3218,
-            47.47966
-          ],
-          [
-            -122.32168,
-            47.47968
-          ],
-          [
-            -122.32156,
-            47.47966
-          ],
-          [
-            -122.32142,
-            47.47957
-          ],
-          [
-            -122.32135,
-            47.47946
-          ],
-          [
-            -122.32133,
-            47.47932
-          ],
-          [
-            -122.32137,
-            47.47919
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797870851000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
     "city": "North Seattle",
     "etrTime": 1798142400000,
     "id": 2273882,
@@ -7057,10 +5838,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798127760000,
     "id": 2273887,
     "identifier": "229272",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.50281,
     "longitude": -122.3475,
     "numPeople": 1,
@@ -7149,10 +5930,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798084800000,
+    "etrTime": 1798134120000,
     "id": 2273892,
     "identifier": "229281",
-    "lastUpdatedTime": 1798052647000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.6962,
     "longitude": -122.29447,
     "numPeople": 1,
@@ -7241,10 +6022,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798084800000,
+    "etrTime": 1798134120000,
     "id": 2273894,
     "identifier": "229286",
-    "lastUpdatedTime": 1798052046000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.76339,
     "longitude": -122.35291,
     "numPeople": 1,
@@ -7333,10 +6114,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798084800000,
+    "etrTime": 1798134120000,
     "id": 2273910,
     "identifier": "229307",
-    "lastUpdatedTime": 1798047486000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.70556,
     "longitude": -122.35123,
     "numPeople": 1,
@@ -7425,102 +6206,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798099140000,
-    "id": 2273911,
-    "identifier": "229304",
-    "lastUpdatedTime": 1798090566000,
-    "latitude": 47.50421,
-    "longitude": -122.32388,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.32372,
-            47.50396
-          ],
-          [
-            -122.32383,
-            47.5039
-          ],
-          [
-            -122.32395,
-            47.50389
-          ],
-          [
-            -122.32407,
-            47.50392
-          ],
-          [
-            -122.32419,
-            47.504
-          ],
-          [
-            -122.32425,
-            47.50411
-          ],
-          [
-            -122.32428,
-            47.50423
-          ],
-          [
-            -122.32425,
-            47.50435
-          ],
-          [
-            -122.32419,
-            47.50445
-          ],
-          [
-            -122.32405,
-            47.50454
-          ],
-          [
-            -122.32393,
-            47.50456
-          ],
-          [
-            -122.32381,
-            47.50454
-          ],
-          [
-            -122.32367,
-            47.50445
-          ],
-          [
-            -122.3236,
-            47.50435
-          ],
-          [
-            -122.32358,
-            47.5042
-          ],
-          [
-            -122.32362,
-            47.50407
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797871945000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798097880000,
+    "etrTime": 1798127760000,
     "id": 2273914,
     "identifier": "229314",
-    "lastUpdatedTime": 1798083605000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.46882,
     "longitude": -122.34428,
     "numPeople": 1,
@@ -7609,10 +6298,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798084800000,
+    "etrTime": 1798134120000,
     "id": 2273926,
     "identifier": "229350",
-    "lastUpdatedTime": 1798052527000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.69191,
     "longitude": -122.3158,
     "numPeople": 1,
@@ -7883,10 +6572,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134480000,
     "id": 2273941,
     "identifier": "229384",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.46736,
     "longitude": -122.28251,
     "numPeople": 1,
@@ -7975,10 +6664,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798099140000,
+    "etrTime": 1798127760000,
     "id": 2273962,
     "identifier": "229451",
-    "lastUpdatedTime": 1798083246000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.48406,
     "longitude": -122.33779,
     "numPeople": 1,
@@ -8067,10 +6756,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798084800000,
+    "etrTime": 1798134120000,
     "id": 2273965,
     "identifier": "229466",
-    "lastUpdatedTime": 1798052286000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.76238,
     "longitude": -122.33076,
     "numPeople": 1,
@@ -8159,10 +6848,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798084800000,
+    "etrTime": 1798134120000,
     "id": 2273968,
     "identifier": "229472",
-    "lastUpdatedTime": 1798054087000,
+    "lastUpdatedTime": 1798116246000,
     "latitude": 47.62027,
     "longitude": -122.30816,
     "numPeople": 1,
@@ -8244,98 +6933,6 @@
       "type": "polygon"
     },
     "startTime": 1797876911000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798084800000,
-    "id": 2273969,
-    "identifier": "229477",
-    "lastUpdatedTime": 1798047486000,
-    "latitude": 47.76715,
-    "longitude": -122.34859,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.34827,
-            47.76685
-          ],
-          [
-            -122.34838,
-            47.76678
-          ],
-          [
-            -122.3485,
-            47.76677
-          ],
-          [
-            -122.34862,
-            47.7668
-          ],
-          [
-            -122.34874,
-            47.76688
-          ],
-          [
-            -122.34881,
-            47.76699
-          ],
-          [
-            -122.34883,
-            47.76711
-          ],
-          [
-            -122.34881,
-            47.76723
-          ],
-          [
-            -122.34874,
-            47.76733
-          ],
-          [
-            -122.3486,
-            47.76742
-          ],
-          [
-            -122.34848,
-            47.76744
-          ],
-          [
-            -122.34836,
-            47.76742
-          ],
-          [
-            -122.34822,
-            47.76733
-          ],
-          [
-            -122.34815,
-            47.76723
-          ],
-          [
-            -122.34813,
-            47.76709
-          ],
-          [
-            -122.34817,
-            47.76695
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797877078000,
     "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
@@ -8434,10 +7031,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134480000,
     "id": 2273979,
     "identifier": "229500",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.48878,
     "longitude": -122.31386,
     "numPeople": 1,
@@ -8617,10 +7214,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798127760000,
     "id": 2273985,
     "identifier": "229514",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.45496,
     "longitude": -122.36182,
     "numPeople": 1,
@@ -8794,186 +7391,6 @@
       "type": "polygon"
     },
     "startTime": 1797880213000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2274010,
-    "identifier": "229558",
-    "lastUpdatedTime": 1798063807000,
-    "latitude": 47.74818,
-    "longitude": -122.34231,
-    "numPeople": 4,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.34192,
-            47.74813
-          ],
-          [
-            -122.34211,
-            47.74781
-          ],
-          [
-            -122.34249,
-            47.74767
-          ],
-          [
-            -122.34261,
-            47.74766
-          ],
-          [
-            -122.34273,
-            47.7477
-          ],
-          [
-            -122.34282,
-            47.74778
-          ],
-          [
-            -122.34288,
-            47.74789
-          ],
-          [
-            -122.34288,
-            47.74802
-          ],
-          [
-            -122.34283,
-            47.74815
-          ],
-          [
-            -122.34244,
-            47.74867
-          ],
-          [
-            -122.34228,
-            47.74877
-          ],
-          [
-            -122.34208,
-            47.74875
-          ],
-          [
-            -122.34193,
-            47.74862
-          ],
-          [
-            -122.34189,
-            47.7485
-          ],
-          [
-            -122.34188,
-            47.74829
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797830823000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798081200000,
-    "id": 2274011,
-    "identifier": "229557",
-    "lastUpdatedTime": 1798045686000,
-    "latitude": 47.47084,
-    "longitude": -122.29902,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.29886,
-            47.4706
-          ],
-          [
-            -122.29897,
-            47.47053
-          ],
-          [
-            -122.29909,
-            47.47052
-          ],
-          [
-            -122.29921,
-            47.47055
-          ],
-          [
-            -122.29933,
-            47.47063
-          ],
-          [
-            -122.29939,
-            47.47074
-          ],
-          [
-            -122.29942,
-            47.47086
-          ],
-          [
-            -122.29939,
-            47.47098
-          ],
-          [
-            -122.29933,
-            47.47108
-          ],
-          [
-            -122.29919,
-            47.47117
-          ],
-          [
-            -122.29907,
-            47.47119
-          ],
-          [
-            -122.29895,
-            47.47117
-          ],
-          [
-            -122.29881,
-            47.47108
-          ],
-          [
-            -122.29874,
-            47.47098
-          ],
-          [
-            -122.29872,
-            47.47084
-          ],
-          [
-            -122.29876,
-            47.4707
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797880689000,
     "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
@@ -9156,10 +7573,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798142400000,
+    "etrTime": 1798146000000,
     "id": 2274021,
     "identifier": "229576",
-    "lastUpdatedTime": 1798063687000,
+    "lastUpdatedTime": 1798128125000,
     "latitude": 47.75677,
     "longitude": -122.2965,
     "numPeople": 2,
@@ -9246,195 +7663,11 @@
   },
   {
     "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2274032,
-    "identifier": "229599",
-    "lastUpdatedTime": 1798063687000,
-    "latitude": 47.62917,
-    "longitude": -122.31901,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.31864,
-            47.62885
-          ],
-          [
-            -122.31875,
-            47.62879
-          ],
-          [
-            -122.31887,
-            47.62877
-          ],
-          [
-            -122.31899,
-            47.62881
-          ],
-          [
-            -122.31911,
-            47.62889
-          ],
-          [
-            -122.31918,
-            47.62899
-          ],
-          [
-            -122.3192,
-            47.62911
-          ],
-          [
-            -122.31918,
-            47.62923
-          ],
-          [
-            -122.31911,
-            47.62933
-          ],
-          [
-            -122.31897,
-            47.62943
-          ],
-          [
-            -122.31885,
-            47.62945
-          ],
-          [
-            -122.31873,
-            47.62943
-          ],
-          [
-            -122.31859,
-            47.62933
-          ],
-          [
-            -122.31852,
-            47.62923
-          ],
-          [
-            -122.3185,
-            47.62909
-          ],
-          [
-            -122.31854,
-            47.62895
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797882378000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2274143,
-    "identifier": "229634",
-    "lastUpdatedTime": 1798083966000,
-    "latitude": 47.7436,
-    "longitude": -122.3317,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.33138,
-            47.74329
-          ],
-          [
-            -122.33149,
-            47.74323
-          ],
-          [
-            -122.33161,
-            47.74322
-          ],
-          [
-            -122.33173,
-            47.74325
-          ],
-          [
-            -122.33185,
-            47.74333
-          ],
-          [
-            -122.33192,
-            47.74343
-          ],
-          [
-            -122.33194,
-            47.74355
-          ],
-          [
-            -122.33192,
-            47.74367
-          ],
-          [
-            -122.33185,
-            47.74378
-          ],
-          [
-            -122.33171,
-            47.74387
-          ],
-          [
-            -122.33159,
-            47.74389
-          ],
-          [
-            -122.33147,
-            47.74387
-          ],
-          [
-            -122.33134,
-            47.74378
-          ],
-          [
-            -122.33127,
-            47.74367
-          ],
-          [
-            -122.33124,
-            47.74353
-          ],
-          [
-            -122.33129,
-            47.7434
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797883539000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798127760000,
     "id": 2274168,
     "identifier": "229639",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.45517,
     "longitude": -122.36028,
     "numPeople": 1,
@@ -9522,103 +7755,11 @@
   },
   {
     "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798081200000,
-    "id": 2274194,
-    "identifier": "229656",
-    "lastUpdatedTime": 1798045686000,
-    "latitude": 47.45299,
-    "longitude": -122.3646,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.36423,
-            47.45267
-          ],
-          [
-            -122.36434,
-            47.45261
-          ],
-          [
-            -122.36446,
-            47.45259
-          ],
-          [
-            -122.36458,
-            47.45262
-          ],
-          [
-            -122.3647,
-            47.45271
-          ],
-          [
-            -122.36477,
-            47.45281
-          ],
-          [
-            -122.36479,
-            47.45293
-          ],
-          [
-            -122.36477,
-            47.45305
-          ],
-          [
-            -122.3647,
-            47.45315
-          ],
-          [
-            -122.36456,
-            47.45324
-          ],
-          [
-            -122.36444,
-            47.45327
-          ],
-          [
-            -122.36432,
-            47.45324
-          ],
-          [
-            -122.36419,
-            47.45315
-          ],
-          [
-            -122.36412,
-            47.45305
-          ],
-          [
-            -122.36409,
-            47.45291
-          ],
-          [
-            -122.36414,
-            47.45277
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797884597000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798142400000,
+    "etrTime": 1798146000000,
     "id": 2274217,
     "identifier": "229669",
-    "lastUpdatedTime": 1798084567000,
+    "lastUpdatedTime": 1798128125000,
     "latitude": 47.73544,
     "longitude": -122.34064,
     "numPeople": 1,
@@ -9799,10 +7940,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134480000,
     "id": 2274265,
     "identifier": "229704",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.51668,
     "longitude": -122.28342,
     "numPeople": 1,
@@ -9891,10 +8032,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097400000,
+    "etrTime": 1798127760000,
     "id": 2274272,
     "identifier": "229707",
-    "lastUpdatedTime": 1798083006000,
+    "lastUpdatedTime": 1798109886000,
     "latitude": 47.50504,
     "longitude": -122.34448,
     "numPeople": 1,
@@ -9983,10 +8124,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134480000,
     "id": 2274281,
     "identifier": "229711",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.51028,
     "longitude": -122.38172,
     "numPeople": 1,
@@ -10075,102 +8216,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
-    "id": 2274287,
-    "identifier": "229715",
-    "lastUpdatedTime": 1798045686000,
-    "latitude": 47.47001,
-    "longitude": -122.36557,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.36535,
-            47.46975
-          ],
-          [
-            -122.36546,
-            47.46969
-          ],
-          [
-            -122.36559,
-            47.46967
-          ],
-          [
-            -122.3657,
-            47.4697
-          ],
-          [
-            -122.36582,
-            47.46979
-          ],
-          [
-            -122.36589,
-            47.46989
-          ],
-          [
-            -122.36592,
-            47.47001
-          ],
-          [
-            -122.36589,
-            47.47013
-          ],
-          [
-            -122.36582,
-            47.47023
-          ],
-          [
-            -122.36569,
-            47.47032
-          ],
-          [
-            -122.36557,
-            47.47035
-          ],
-          [
-            -122.36545,
-            47.47032
-          ],
-          [
-            -122.36531,
-            47.47023
-          ],
-          [
-            -122.36524,
-            47.47013
-          ],
-          [
-            -122.36522,
-            47.46999
-          ],
-          [
-            -122.36526,
-            47.46985
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797886702000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798095600000,
+    "etrTime": 1798134480000,
     "id": 2274347,
     "identifier": "229760",
-    "lastUpdatedTime": 1798082886000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.51149,
     "longitude": -122.33131,
     "numPeople": 1,
@@ -10259,10 +8308,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134480000,
     "id": 2274362,
     "identifier": "229781",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.46815,
     "longitude": -122.32847,
     "numPeople": 1,
@@ -10354,7 +8403,7 @@
     "etrTime": 1798142400000,
     "id": 2274363,
     "identifier": "229786",
-    "lastUpdatedTime": 1798063807000,
+    "lastUpdatedTime": 1798127649000,
     "latitude": 47.77749,
     "longitude": -122.36547,
     "numPeople": 6,
@@ -10429,187 +8478,16 @@
     },
     "startTime": 1797869195000,
     "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798081200000,
-    "id": 2274367,
-    "identifier": "229790",
-    "lastUpdatedTime": 1798045686000,
-    "latitude": 47.4914,
-    "longitude": -122.34722,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.34695,
-            47.49112
-          ],
-          [
-            -122.34706,
-            47.49106
-          ],
-          [
-            -122.34718,
-            47.49104
-          ],
-          [
-            -122.3473,
-            47.49108
-          ],
-          [
-            -122.34742,
-            47.49116
-          ],
-          [
-            -122.34749,
-            47.49126
-          ],
-          [
-            -122.34751,
-            47.49138
-          ],
-          [
-            -122.34749,
-            47.4915
-          ],
-          [
-            -122.34742,
-            47.4916
-          ],
-          [
-            -122.34728,
-            47.4917
-          ],
-          [
-            -122.34716,
-            47.49172
-          ],
-          [
-            -122.34704,
-            47.4917
-          ],
-          [
-            -122.34691,
-            47.4916
-          ],
-          [
-            -122.34684,
-            47.4915
-          ],
-          [
-            -122.34681,
-            47.49136
-          ],
-          [
-            -122.34686,
-            47.49123
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797890073000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2274408,
-    "identifier": "229830",
-    "lastUpdatedTime": 1798103046000,
-    "latitude": 47.77311,
-    "longitude": -122.30358,
-    "numPeople": 17,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.303,
-            47.77328
-          ],
-          [
-            -122.30296,
-            47.77308
-          ],
-          [
-            -122.30298,
-            47.77294
-          ],
-          [
-            -122.30307,
-            47.77283
-          ],
-          [
-            -122.30321,
-            47.77276
-          ],
-          [
-            -122.30404,
-            47.77276
-          ],
-          [
-            -122.3042,
-            47.77284
-          ],
-          [
-            -122.30429,
-            47.773
-          ],
-          [
-            -122.30428,
-            47.77316
-          ],
-          [
-            -122.30419,
-            47.7733
-          ],
-          [
-            -122.30366,
-            47.77352
-          ],
-          [
-            -122.3032,
-            47.77352
-          ],
-          [
-            -122.30307,
-            47.77343
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797891900000,
-    "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
   },
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097880000,
+    "etrTime": 1798134480000,
     "id": 2274412,
     "identifier": "229837",
-    "lastUpdatedTime": 1798083605000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.5071,
     "longitude": -122.33171,
     "numPeople": 1,
@@ -10698,10 +8576,10 @@
   {
     "cause": "Tree/Vegetation",
     "city": "North Seattle",
-    "etrTime": 1798142400000,
+    "etrTime": 1798146000000,
     "id": 2274425,
     "identifier": "229853",
-    "lastUpdatedTime": 1798083726000,
+    "lastUpdatedTime": 1798128125000,
     "latitude": 47.76986,
     "longitude": -122.34965,
     "numPeople": 1,
@@ -10790,10 +8668,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798084800000,
+    "etrTime": 1798146000000,
     "id": 2274426,
     "identifier": "229858",
-    "lastUpdatedTime": 1798061767000,
+    "lastUpdatedTime": 1798128125000,
     "latitude": 47.66002,
     "longitude": -122.39474,
     "numPeople": 1,
@@ -10882,10 +8760,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798099140000,
+    "etrTime": 1798110000000,
     "id": 2274429,
     "identifier": "229863",
-    "lastUpdatedTime": 1798083246000,
+    "lastUpdatedTime": 1798105206000,
     "latitude": 47.48678,
     "longitude": -122.28057,
     "numPeople": 1,
@@ -10974,10 +8852,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798142400000,
+    "etrTime": 1798146000000,
     "id": 2274435,
     "identifier": "229881",
-    "lastUpdatedTime": 1798063687000,
+    "lastUpdatedTime": 1798128125000,
     "latitude": 47.75296,
     "longitude": -122.30583,
     "numPeople": 1,
@@ -11064,247 +8942,11 @@
   },
   {
     "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2274442,
-    "identifier": "229903",
-    "lastUpdatedTime": 1798090326000,
-    "latitude": 47.7642,
-    "longitude": -122.29465,
-    "numPeople": 12,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.2931,
-            47.76276
-          ],
-          [
-            -122.29322,
-            47.76279
-          ],
-          [
-            -122.29334,
-            47.76287
-          ],
-          [
-            -122.29341,
-            47.76298
-          ],
-          [
-            -122.29343,
-            47.7631
-          ],
-          [
-            -122.29342,
-            47.76317
-          ],
-          [
-            -122.29348,
-            47.76317
-          ],
-          [
-            -122.29433,
-            47.7636
-          ],
-          [
-            -122.29441,
-            47.76372
-          ],
-          [
-            -122.29448,
-            47.76371
-          ],
-          [
-            -122.29457,
-            47.76374
-          ],
-          [
-            -122.29464,
-            47.76363
-          ],
-          [
-            -122.29474,
-            47.76353
-          ],
-          [
-            -122.29486,
-            47.76349
-          ],
-          [
-            -122.29527,
-            47.76352
-          ],
-          [
-            -122.29542,
-            47.76362
-          ],
-          [
-            -122.29548,
-            47.76373
-          ],
-          [
-            -122.2955,
-            47.76387
-          ],
-          [
-            -122.29546,
-            47.76398
-          ],
-          [
-            -122.29537,
-            47.76408
-          ],
-          [
-            -122.29608,
-            47.7645
-          ],
-          [
-            -122.29614,
-            47.76461
-          ],
-          [
-            -122.29621,
-            47.76487
-          ],
-          [
-            -122.29618,
-            47.76507
-          ],
-          [
-            -122.29609,
-            47.76518
-          ],
-          [
-            -122.29596,
-            47.76524
-          ],
-          [
-            -122.29483,
-            47.76541
-          ],
-          [
-            -122.29465,
-            47.76538
-          ],
-          [
-            -122.29451,
-            47.76524
-          ],
-          [
-            -122.29448,
-            47.76504
-          ],
-          [
-            -122.29474,
-            47.76447
-          ],
-          [
-            -122.29473,
-            47.76448
-          ],
-          [
-            -122.2946,
-            47.76447
-          ],
-          [
-            -122.29449,
-            47.76442
-          ],
-          [
-            -122.29447,
-            47.76439
-          ],
-          [
-            -122.29446,
-            47.76439
-          ],
-          [
-            -122.29434,
-            47.76437
-          ],
-          [
-            -122.2942,
-            47.76427
-          ],
-          [
-            -122.29413,
-            47.76417
-          ],
-          [
-            -122.29413,
-            47.76415
-          ],
-          [
-            -122.29375,
-            47.76421
-          ],
-          [
-            -122.29354,
-            47.76413
-          ],
-          [
-            -122.29311,
-            47.76359
-          ],
-          [
-            -122.29309,
-            47.76343
-          ],
-          [
-            -122.29308,
-            47.76344
-          ],
-          [
-            -122.29296,
-            47.76341
-          ],
-          [
-            -122.29282,
-            47.76332
-          ],
-          [
-            -122.29276,
-            47.76322
-          ],
-          [
-            -122.29273,
-            47.76308
-          ],
-          [
-            -122.29277,
-            47.76294
-          ],
-          [
-            -122.29287,
-            47.76284
-          ],
-          [
-            -122.29298,
-            47.76278
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797895320000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798097520000,
+    "etrTime": 1798134480000,
     "id": 2274451,
     "identifier": "229923",
-    "lastUpdatedTime": 1798083246000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.4907,
     "longitude": -122.32277,
     "numPeople": 1,
@@ -11393,101 +9035,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2274452,
-    "identifier": "229921",
-    "lastUpdatedTime": 1798063807000,
-    "latitude": 47.7448,
-    "longitude": -122.3425,
-    "numPeople": 8,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.34333,
-            47.74478
-          ],
-          [
-            -122.3433,
-            47.74532
-          ],
-          [
-            -122.34324,
-            47.74547
-          ],
-          [
-            -122.34307,
-            47.74559
-          ],
-          [
-            -122.34273,
-            47.74561
-          ],
-          [
-            -122.34242,
-            47.74556
-          ],
-          [
-            -122.34231,
-            47.74551
-          ],
-          [
-            -122.34153,
-            47.74489
-          ],
-          [
-            -122.34146,
-            47.74479
-          ],
-          [
-            -122.34144,
-            47.74465
-          ],
-          [
-            -122.34147,
-            47.74453
-          ],
-          [
-            -122.34156,
-            47.74442
-          ],
-          [
-            -122.34215,
-            47.74413
-          ],
-          [
-            -122.34304,
-            47.74409
-          ],
-          [
-            -122.34321,
-            47.74415
-          ],
-          [
-            -122.34331,
-            47.74428
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797830978000,
-    "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
+    "etrTime": 1798146000000,
     "id": 2274460,
     "identifier": "229941",
-    "lastUpdatedTime": 1798083726000,
+    "lastUpdatedTime": 1798128125000,
     "latitude": 47.76968,
     "longitude": -122.34834,
     "numPeople": 1,
@@ -11576,10 +9127,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798084800000,
+    "etrTime": 1798146000000,
     "id": 2274464,
     "identifier": "229953",
-    "lastUpdatedTime": 1798061887000,
+    "lastUpdatedTime": 1798128125000,
     "latitude": 47.77731,
     "longitude": -122.32349,
     "numPeople": 1,
@@ -11661,98 +9212,6 @@
       "type": "polygon"
     },
     "startTime": 1797898090000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798081200000,
-    "id": 2274465,
-    "identifier": "229957",
-    "lastUpdatedTime": 1798045686000,
-    "latitude": 47.51865,
-    "longitude": -122.33879,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.33863,
-            47.51841
-          ],
-          [
-            -122.33874,
-            47.51835
-          ],
-          [
-            -122.33886,
-            47.51834
-          ],
-          [
-            -122.33898,
-            47.51837
-          ],
-          [
-            -122.3391,
-            47.51845
-          ],
-          [
-            -122.33917,
-            47.51855
-          ],
-          [
-            -122.33919,
-            47.51867
-          ],
-          [
-            -122.33917,
-            47.51879
-          ],
-          [
-            -122.3391,
-            47.5189
-          ],
-          [
-            -122.33896,
-            47.51899
-          ],
-          [
-            -122.33884,
-            47.51901
-          ],
-          [
-            -122.33872,
-            47.51899
-          ],
-          [
-            -122.33858,
-            47.5189
-          ],
-          [
-            -122.33851,
-            47.51879
-          ],
-          [
-            -122.33849,
-            47.51865
-          ],
-          [
-            -122.33853,
-            47.51852
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797898313000,
     "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
@@ -11944,97 +9403,6 @@
     "cause": "Investigating",
     "city": "North Seattle",
     "etrTime": 1798142400000,
-    "id": 2274477,
-    "identifier": "229976",
-    "lastUpdatedTime": 1798063807000,
-    "latitude": 47.76148,
-    "longitude": -122.30397,
-    "numPeople": 7,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.30476,
-            47.76121
-          ],
-          [
-            -122.30415,
-            47.7625
-          ],
-          [
-            -122.30406,
-            47.76258
-          ],
-          [
-            -122.30394,
-            47.76262
-          ],
-          [
-            -122.30382,
-            47.76261
-          ],
-          [
-            -122.30371,
-            47.76255
-          ],
-          [
-            -122.30327,
-            47.76186
-          ],
-          [
-            -122.30322,
-            47.76174
-          ],
-          [
-            -122.30341,
-            47.7609
-          ],
-          [
-            -122.30347,
-            47.76078
-          ],
-          [
-            -122.30358,
-            47.76069
-          ],
-          [
-            -122.30393,
-            47.76056
-          ],
-          [
-            -122.30443,
-            47.76059
-          ],
-          [
-            -122.30455,
-            47.76066
-          ],
-          [
-            -122.30475,
-            47.76092
-          ],
-          [
-            -122.30479,
-            47.76106
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797870542000,
-    "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
     "id": 2274510,
     "identifier": "230030",
     "lastUpdatedTime": 1798063687000,
@@ -12210,98 +9578,6 @@
       "type": "polygon"
     },
     "startTime": 1797908550000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Tree/Vegetation",
-    "city": "North Seattle",
-    "etrTime": 1798112700000,
-    "id": 2274520,
-    "identifier": "230055",
-    "lastUpdatedTime": 1798102087000,
-    "latitude": 47.69721,
-    "longitude": -122.31541,
-    "numPeople": 15,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.3153,
-            47.6966
-          ],
-          [
-            -122.31606,
-            47.69658
-          ],
-          [
-            -122.31626,
-            47.69668
-          ],
-          [
-            -122.31634,
-            47.6968
-          ],
-          [
-            -122.31652,
-            47.6974
-          ],
-          [
-            -122.31652,
-            47.69754
-          ],
-          [
-            -122.31644,
-            47.69768
-          ],
-          [
-            -122.31623,
-            47.69778
-          ],
-          [
-            -122.31508,
-            47.69777
-          ],
-          [
-            -122.31454,
-            47.6977
-          ],
-          [
-            -122.31438,
-            47.69761
-          ],
-          [
-            -122.3143,
-            47.69747
-          ],
-          [
-            -122.31424,
-            47.69714
-          ],
-          [
-            -122.31426,
-            47.69702
-          ],
-          [
-            -122.31432,
-            47.69691
-          ],
-          [
-            -122.31445,
-            47.69682
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797820642000,
     "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
@@ -12491,10 +9767,10 @@
   {
     "cause": "Tree/Vegetation",
     "city": "North Seattle",
-    "etrTime": 1798088400000,
+    "etrTime": 1798142400000,
     "id": 2274534,
     "identifier": "230108",
-    "lastUpdatedTime": 1798064886000,
+    "lastUpdatedTime": 1798106766000,
     "latitude": 47.75789,
     "longitude": -122.36091,
     "numPeople": 1,
@@ -12583,10 +9859,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134480000,
     "id": 2274554,
     "identifier": "230147",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.60674,
     "longitude": -122.32041,
     "numPeople": 1,
@@ -12753,182 +10029,6 @@
     },
     "startTime": 1797938238000,
     "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2274581,
-    "identifier": "230189",
-    "lastUpdatedTime": 1798063807000,
-    "latitude": 47.69264,
-    "longitude": -122.3149,
-    "numPeople": 7,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.31548,
-            47.69241
-          ],
-          [
-            -122.31548,
-            47.69291
-          ],
-          [
-            -122.31542,
-            47.69303
-          ],
-          [
-            -122.31532,
-            47.69311
-          ],
-          [
-            -122.3152,
-            47.69314
-          ],
-          [
-            -122.31458,
-            47.69317
-          ],
-          [
-            -122.31443,
-            47.69311
-          ],
-          [
-            -122.31434,
-            47.693
-          ],
-          [
-            -122.3143,
-            47.69273
-          ],
-          [
-            -122.3143,
-            47.69237
-          ],
-          [
-            -122.31435,
-            47.69224
-          ],
-          [
-            -122.31447,
-            47.69213
-          ],
-          [
-            -122.31461,
-            47.6921
-          ],
-          [
-            -122.31525,
-            47.69213
-          ],
-          [
-            -122.31542,
-            47.69224
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797877917000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798117200000,
-    "id": 2274582,
-    "identifier": "230188",
-    "lastUpdatedTime": 1798091406000,
-    "latitude": 47.69299,
-    "longitude": -122.30811,
-    "numPeople": 9,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.30781,
-            47.6935
-          ],
-          [
-            -122.30764,
-            47.69291
-          ],
-          [
-            -122.30768,
-            47.69272
-          ],
-          [
-            -122.30786,
-            47.69248
-          ],
-          [
-            -122.30798,
-            47.6924
-          ],
-          [
-            -122.30829,
-            47.69235
-          ],
-          [
-            -122.30844,
-            47.69239
-          ],
-          [
-            -122.30855,
-            47.69249
-          ],
-          [
-            -122.3086,
-            47.69262
-          ],
-          [
-            -122.3086,
-            47.69322
-          ],
-          [
-            -122.30855,
-            47.69336
-          ],
-          [
-            -122.30833,
-            47.69364
-          ],
-          [
-            -122.30817,
-            47.69372
-          ],
-          [
-            -122.30795,
-            47.69369
-          ],
-          [
-            -122.30786,
-            47.6936
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797829502000,
-    "state": "WA",
-    "status": "Dispatched",
     "title": "Outage"
   },
   {
@@ -13282,12 +10382,12 @@
     "title": "Outage"
   },
   {
-    "cause": "Investigating",
+    "cause": "Tree/Vegetation",
     "city": "South Seattle",
     "etrTime": 1798081200000,
     "id": 2274738,
     "identifier": "230276",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798121526000,
     "latitude": 47.48003,
     "longitude": -122.29952,
     "numPeople": 1,
@@ -13370,15 +10470,16 @@
     },
     "startTime": 1797957161000,
     "state": "WA",
+    "status": "Dispatched",
     "title": "Outage"
   },
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798106400000,
+    "etrTime": 1798138800000,
     "id": 2274770,
     "identifier": "230315",
-    "lastUpdatedTime": 1798080726000,
+    "lastUpdatedTime": 1798129926000,
     "latitude": 47.7582,
     "longitude": -122.32373,
     "numPeople": 12,
@@ -13549,7 +10650,7 @@
     "etrTime": 1798142400000,
     "id": 2274785,
     "identifier": "230346",
-    "lastUpdatedTime": 1798063807000,
+    "lastUpdatedTime": 1798127649000,
     "latitude": 47.71508,
     "longitude": -122.31935,
     "numPeople": 4,
@@ -13624,6 +10725,7 @@
     },
     "startTime": 1797943798000,
     "state": "WA",
+    "status": "Dispatched",
     "title": "Outage"
   },
   {
@@ -13904,10 +11006,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798081200000,
+    "etrTime": 1798134480000,
     "id": 2274821,
     "identifier": "230396",
-    "lastUpdatedTime": 1798045686000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.54746,
     "longitude": -122.28921,
     "numPeople": 1,
@@ -14433,10 +11535,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798099140000,
+    "etrTime": 1798134480000,
     "id": 2274902,
     "identifier": "230531",
-    "lastUpdatedTime": 1798083366000,
+    "lastUpdatedTime": 1798116605000,
     "latitude": 47.48266,
     "longitude": -122.30479,
     "numPeople": 1,
@@ -14706,12 +11808,12 @@
     "title": "Outage"
   },
   {
-    "cause": "Investigating",
+    "cause": "Tree/Vegetation",
     "city": "North Seattle",
     "etrTime": 1798142400000,
     "id": 2274917,
     "identifier": "230562",
-    "lastUpdatedTime": 1798083726000,
+    "lastUpdatedTime": 1798115646000,
     "latitude": 47.77459,
     "longitude": -122.35182,
     "numPeople": 1,
@@ -14793,94 +11895,6 @@
       "type": "polygon"
     },
     "startTime": 1797980900000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798117200000,
-    "id": 2274919,
-    "identifier": "230568",
-    "lastUpdatedTime": 1798091406000,
-    "latitude": 47.72461,
-    "longitude": -122.30306,
-    "numPeople": 9,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.30251,
-            47.72403
-          ],
-          [
-            -122.30277,
-            47.72384
-          ],
-          [
-            -122.30295,
-            47.72381
-          ],
-          [
-            -122.30383,
-            47.72419
-          ],
-          [
-            -122.30392,
-            47.7243
-          ],
-          [
-            -122.30395,
-            47.72444
-          ],
-          [
-            -122.30391,
-            47.72493
-          ],
-          [
-            -122.30385,
-            47.72508
-          ],
-          [
-            -122.30375,
-            47.72516
-          ],
-          [
-            -122.30362,
-            47.7252
-          ],
-          [
-            -122.30243,
-            47.72524
-          ],
-          [
-            -122.30224,
-            47.72517
-          ],
-          [
-            -122.30213,
-            47.72503
-          ],
-          [
-            -122.30213,
-            47.72484
-          ],
-          [
-            -122.30242,
-            47.72414
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797885354000,
     "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
@@ -14982,7 +11996,7 @@
     "etrTime": 1798142400000,
     "id": 2274936,
     "identifier": "230601",
-    "lastUpdatedTime": 1798063807000,
+    "lastUpdatedTime": 1798127649000,
     "latitude": 47.75192,
     "longitude": -122.30923,
     "numPeople": 3,
@@ -15053,6 +12067,7 @@
     },
     "startTime": 1797868956000,
     "state": "WA",
+    "status": "Dispatched",
     "title": "Outage"
   },
   {
@@ -15148,7 +12163,7 @@
     "etrTime": 1798142400000,
     "id": 2274970,
     "identifier": "230633",
-    "lastUpdatedTime": 1798063807000,
+    "lastUpdatedTime": 1798127649000,
     "latitude": 47.70215,
     "longitude": -122.311,
     "numPeople": 6,
@@ -15227,6 +12242,7 @@
     },
     "startTime": 1797992766000,
     "state": "WA",
+    "status": "Dispatched",
     "title": "Outage"
   },
   {
@@ -15235,7 +12251,7 @@
     "etrTime": 1798142400000,
     "id": 2274979,
     "identifier": "230643",
-    "lastUpdatedTime": 1798063807000,
+    "lastUpdatedTime": 1798127649000,
     "latitude": 47.7751,
     "longitude": -122.35009,
     "numPeople": 4,
@@ -15310,6 +12326,7 @@
     },
     "startTime": 1797995278000,
     "state": "WA",
+    "status": "Dispatched",
     "title": "Outage"
   },
   {
@@ -15682,7 +12699,7 @@
     "etrTime": 1798142400000,
     "id": 2275138,
     "identifier": "230683",
-    "lastUpdatedTime": 1798063807000,
+    "lastUpdatedTime": 1798127649000,
     "latitude": 47.77237,
     "longitude": -122.28805,
     "numPeople": 4,
@@ -15757,15 +12774,16 @@
     },
     "startTime": 1797963163000,
     "state": "WA",
+    "status": "Dispatched",
     "title": "Outage"
   },
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798084800000,
+    "etrTime": 1798146000000,
     "id": 2275141,
     "identifier": "230686",
-    "lastUpdatedTime": 1798026006000,
+    "lastUpdatedTime": 1798128125000,
     "latitude": 47.75108,
     "longitude": -122.30629,
     "numPeople": 2,
@@ -15852,7 +12870,7 @@
     "etrTime": 1798142400000,
     "id": 2275159,
     "identifier": "230692",
-    "lastUpdatedTime": 1798063807000,
+    "lastUpdatedTime": 1798127649000,
     "latitude": 47.76959,
     "longitude": -122.34739,
     "numPeople": 7,
@@ -15934,93 +12952,6 @@
       "type": "polygon"
     },
     "startTime": 1798010962000,
-    "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275177,
-    "identifier": "230733",
-    "lastUpdatedTime": 1798063687000,
-    "latitude": 47.76641,
-    "longitude": -122.33319,
-    "numPeople": 11,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.33366,
-            47.76703
-          ],
-          [
-            -122.3327,
-            47.76702
-          ],
-          [
-            -122.33249,
-            47.76692
-          ],
-          [
-            -122.33241,
-            47.76674
-          ],
-          [
-            -122.33238,
-            47.76612
-          ],
-          [
-            -122.3324,
-            47.76598
-          ],
-          [
-            -122.33247,
-            47.76588
-          ],
-          [
-            -122.33265,
-            47.76579
-          ],
-          [
-            -122.33323,
-            47.76578
-          ],
-          [
-            -122.33361,
-            47.7658
-          ],
-          [
-            -122.33377,
-            47.76588
-          ],
-          [
-            -122.33401,
-            47.76615
-          ],
-          [
-            -122.33405,
-            47.76635
-          ],
-          [
-            -122.33393,
-            47.76687
-          ],
-          [
-            -122.33382,
-            47.76699
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797887700000,
     "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
@@ -16113,373 +13044,6 @@
       "type": "polygon"
     },
     "startTime": 1797826059000,
-    "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275239,
-    "identifier": "230746",
-    "lastUpdatedTime": 1798102329000,
-    "latitude": 47.71605,
-    "longitude": -122.37002,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.3697,
-            47.71575
-          ],
-          [
-            -122.36982,
-            47.71569
-          ],
-          [
-            -122.36994,
-            47.71567
-          ],
-          [
-            -122.37006,
-            47.7157
-          ],
-          [
-            -122.37017,
-            47.71579
-          ],
-          [
-            -122.37024,
-            47.71589
-          ],
-          [
-            -122.37027,
-            47.71601
-          ],
-          [
-            -122.37024,
-            47.71613
-          ],
-          [
-            -122.37017,
-            47.71623
-          ],
-          [
-            -122.37004,
-            47.71632
-          ],
-          [
-            -122.36992,
-            47.71635
-          ],
-          [
-            -122.3698,
-            47.71632
-          ],
-          [
-            -122.36966,
-            47.71623
-          ],
-          [
-            -122.36959,
-            47.71613
-          ],
-          [
-            -122.36957,
-            47.71599
-          ],
-          [
-            -122.36961,
-            47.71585
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797968404000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275240,
-    "identifier": "230745",
-    "lastUpdatedTime": 1798102329000,
-    "latitude": 47.71623,
-    "longitude": -122.36975,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.36953,
-            47.71596
-          ],
-          [
-            -122.36964,
-            47.7159
-          ],
-          [
-            -122.36977,
-            47.71589
-          ],
-          [
-            -122.36988,
-            47.71592
-          ],
-          [
-            -122.37,
-            47.716
-          ],
-          [
-            -122.37007,
-            47.71611
-          ],
-          [
-            -122.3701,
-            47.71623
-          ],
-          [
-            -122.37007,
-            47.71635
-          ],
-          [
-            -122.37,
-            47.71645
-          ],
-          [
-            -122.36987,
-            47.71654
-          ],
-          [
-            -122.36975,
-            47.71656
-          ],
-          [
-            -122.36963,
-            47.71654
-          ],
-          [
-            -122.36949,
-            47.71645
-          ],
-          [
-            -122.36942,
-            47.71635
-          ],
-          [
-            -122.3694,
-            47.7162
-          ],
-          [
-            -122.36944,
-            47.71607
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797876577000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275294,
-    "identifier": "230752",
-    "lastUpdatedTime": 1798083966000,
-    "latitude": 47.74849,
-    "longitude": -122.34258,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.34242,
-            47.74825
-          ],
-          [
-            -122.34253,
-            47.74819
-          ],
-          [
-            -122.34265,
-            47.74817
-          ],
-          [
-            -122.34277,
-            47.7482
-          ],
-          [
-            -122.34289,
-            47.74829
-          ],
-          [
-            -122.34296,
-            47.74839
-          ],
-          [
-            -122.34298,
-            47.74851
-          ],
-          [
-            -122.34296,
-            47.74863
-          ],
-          [
-            -122.34289,
-            47.74873
-          ],
-          [
-            -122.34275,
-            47.74882
-          ],
-          [
-            -122.34263,
-            47.74885
-          ],
-          [
-            -122.34251,
-            47.74882
-          ],
-          [
-            -122.34237,
-            47.74873
-          ],
-          [
-            -122.34231,
-            47.74863
-          ],
-          [
-            -122.34228,
-            47.74849
-          ],
-          [
-            -122.34232,
-            47.74835
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1797890416000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275332,
-    "identifier": "230766",
-    "lastUpdatedTime": 1798063687000,
-    "latitude": 47.75789,
-    "longitude": -122.36091,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.36069,
-            47.75763
-          ],
-          [
-            -122.3608,
-            47.75757
-          ],
-          [
-            -122.36092,
-            47.75755
-          ],
-          [
-            -122.36104,
-            47.75759
-          ],
-          [
-            -122.36116,
-            47.75767
-          ],
-          [
-            -122.36123,
-            47.75777
-          ],
-          [
-            -122.36125,
-            47.75789
-          ],
-          [
-            -122.36123,
-            47.75801
-          ],
-          [
-            -122.36116,
-            47.75811
-          ],
-          [
-            -122.36102,
-            47.75821
-          ],
-          [
-            -122.3609,
-            47.75823
-          ],
-          [
-            -122.36078,
-            47.75821
-          ],
-          [
-            -122.36064,
-            47.75811
-          ],
-          [
-            -122.36058,
-            47.75801
-          ],
-          [
-            -122.36055,
-            47.75787
-          ],
-          [
-            -122.36059,
-            47.75773
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798033210000,
     "state": "WA",
     "title": "Outage"
   },
@@ -16669,10 +13233,10 @@
   {
     "cause": "Tree/Vegetation",
     "city": "North Seattle",
-    "etrTime": 1798142400000,
+    "etrTime": 1798149600000,
     "id": 2275517,
     "identifier": "230853",
-    "lastUpdatedTime": 1798063687000,
+    "lastUpdatedTime": 1798107006000,
     "latitude": 47.7311,
     "longitude": -122.34307,
     "numPeople": 1,
@@ -16846,557 +13410,6 @@
       "type": "polygon"
     },
     "startTime": 1798045703000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275586,
-    "identifier": "230883",
-    "lastUpdatedTime": 1798083605000,
-    "latitude": 47.77487,
-    "longitude": -122.35014,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.34998,
-            47.77463
-          ],
-          [
-            -122.35009,
-            47.77457
-          ],
-          [
-            -122.35021,
-            47.77455
-          ],
-          [
-            -122.35033,
-            47.77458
-          ],
-          [
-            -122.35044,
-            47.77467
-          ],
-          [
-            -122.35051,
-            47.77477
-          ],
-          [
-            -122.35054,
-            47.77489
-          ],
-          [
-            -122.35051,
-            47.77501
-          ],
-          [
-            -122.35044,
-            47.77511
-          ],
-          [
-            -122.35031,
-            47.7752
-          ],
-          [
-            -122.35019,
-            47.77523
-          ],
-          [
-            -122.35007,
-            47.7752
-          ],
-          [
-            -122.34993,
-            47.77511
-          ],
-          [
-            -122.34986,
-            47.77501
-          ],
-          [
-            -122.34984,
-            47.77487
-          ],
-          [
-            -122.34988,
-            47.77473
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798047720000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275627,
-    "identifier": "230913",
-    "lastUpdatedTime": 1798063687000,
-    "latitude": 47.68786,
-    "longitude": -122.29342,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.2933,
-            47.68764
-          ],
-          [
-            -122.29341,
-            47.68758
-          ],
-          [
-            -122.29354,
-            47.68756
-          ],
-          [
-            -122.29365,
-            47.68759
-          ],
-          [
-            -122.29377,
-            47.68768
-          ],
-          [
-            -122.29384,
-            47.68778
-          ],
-          [
-            -122.29387,
-            47.6879
-          ],
-          [
-            -122.29384,
-            47.68802
-          ],
-          [
-            -122.29377,
-            47.68812
-          ],
-          [
-            -122.29364,
-            47.68822
-          ],
-          [
-            -122.29352,
-            47.68824
-          ],
-          [
-            -122.29339,
-            47.68822
-          ],
-          [
-            -122.29326,
-            47.68812
-          ],
-          [
-            -122.29319,
-            47.68802
-          ],
-          [
-            -122.29317,
-            47.68788
-          ],
-          [
-            -122.29321,
-            47.68774
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798050255000,
-    "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275674,
-    "identifier": "230969",
-    "lastUpdatedTime": 1798084687000,
-    "latitude": 47.73577,
-    "longitude": -122.35096,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.35075,
-            47.7355
-          ],
-          [
-            -122.35086,
-            47.73544
-          ],
-          [
-            -122.35098,
-            47.73543
-          ],
-          [
-            -122.3511,
-            47.73546
-          ],
-          [
-            -122.35122,
-            47.73554
-          ],
-          [
-            -122.35129,
-            47.73564
-          ],
-          [
-            -122.35131,
-            47.73576
-          ],
-          [
-            -122.35129,
-            47.73589
-          ],
-          [
-            -122.35122,
-            47.73599
-          ],
-          [
-            -122.35108,
-            47.73608
-          ],
-          [
-            -122.35096,
-            47.7361
-          ],
-          [
-            -122.35084,
-            47.73608
-          ],
-          [
-            -122.3507,
-            47.73599
-          ],
-          [
-            -122.35063,
-            47.73589
-          ],
-          [
-            -122.35061,
-            47.73574
-          ],
-          [
-            -122.35065,
-            47.73561
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798051382000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Tree/Vegetation",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275689,
-    "identifier": "230994",
-    "lastUpdatedTime": 1798101726000,
-    "latitude": 47.71743,
-    "longitude": -122.36441,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.3643,
-            47.71721
-          ],
-          [
-            -122.36441,
-            47.71715
-          ],
-          [
-            -122.36453,
-            47.71713
-          ],
-          [
-            -122.36465,
-            47.71717
-          ],
-          [
-            -122.36477,
-            47.71725
-          ],
-          [
-            -122.36484,
-            47.71735
-          ],
-          [
-            -122.36486,
-            47.71747
-          ],
-          [
-            -122.36484,
-            47.71759
-          ],
-          [
-            -122.36477,
-            47.71769
-          ],
-          [
-            -122.36463,
-            47.71779
-          ],
-          [
-            -122.36451,
-            47.71781
-          ],
-          [
-            -122.36439,
-            47.71779
-          ],
-          [
-            -122.36425,
-            47.71769
-          ],
-          [
-            -122.36419,
-            47.71759
-          ],
-          [
-            -122.36416,
-            47.71745
-          ],
-          [
-            -122.3642,
-            47.71732
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798055394000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Tree/Vegetation",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275703,
-    "identifier": "231012",
-    "lastUpdatedTime": 1798081445000,
-    "latitude": 47.72843,
-    "longitude": -122.35886,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.3587,
-            47.72819
-          ],
-          [
-            -122.35881,
-            47.72813
-          ],
-          [
-            -122.35893,
-            47.72811
-          ],
-          [
-            -122.35905,
-            47.72814
-          ],
-          [
-            -122.35917,
-            47.72823
-          ],
-          [
-            -122.35923,
-            47.72833
-          ],
-          [
-            -122.35926,
-            47.72845
-          ],
-          [
-            -122.35923,
-            47.72857
-          ],
-          [
-            -122.35917,
-            47.72867
-          ],
-          [
-            -122.35903,
-            47.72876
-          ],
-          [
-            -122.35891,
-            47.72879
-          ],
-          [
-            -122.35879,
-            47.72876
-          ],
-          [
-            -122.35865,
-            47.72867
-          ],
-          [
-            -122.35858,
-            47.72857
-          ],
-          [
-            -122.35856,
-            47.72843
-          ],
-          [
-            -122.3586,
-            47.72829
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798056868000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Tree/Vegetation",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275784,
-    "identifier": "231050",
-    "lastUpdatedTime": 1798093925000,
-    "latitude": 47.77079,
-    "longitude": -122.3586,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.35838,
-            47.77053
-          ],
-          [
-            -122.35849,
-            47.77047
-          ],
-          [
-            -122.35862,
-            47.77045
-          ],
-          [
-            -122.35873,
-            47.77048
-          ],
-          [
-            -122.35885,
-            47.77057
-          ],
-          [
-            -122.35892,
-            47.77067
-          ],
-          [
-            -122.35895,
-            47.77079
-          ],
-          [
-            -122.35892,
-            47.77091
-          ],
-          [
-            -122.35885,
-            47.77101
-          ],
-          [
-            -122.35872,
-            47.7711
-          ],
-          [
-            -122.35859,
-            47.77113
-          ],
-          [
-            -122.35847,
-            47.7711
-          ],
-          [
-            -122.35834,
-            47.77101
-          ],
-          [
-            -122.35827,
-            47.77091
-          ],
-          [
-            -122.35825,
-            47.77077
-          ],
-          [
-            -122.35829,
-            47.77063
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798060740000,
     "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
@@ -17770,98 +13783,6 @@
     "title": "Outage"
   },
   {
-    "cause": "Tree/Vegetation",
-    "city": "South Seattle",
-    "etrTime": 1798110100000,
-    "id": 2275910,
-    "identifier": "231093",
-    "lastUpdatedTime": 1798088526000,
-    "latitude": 47.50272,
-    "longitude": -122.32696,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.32679,
-            47.50248
-          ],
-          [
-            -122.3269,
-            47.50242
-          ],
-          [
-            -122.32703,
-            47.50241
-          ],
-          [
-            -122.32714,
-            47.50244
-          ],
-          [
-            -122.32726,
-            47.50252
-          ],
-          [
-            -122.32733,
-            47.50262
-          ],
-          [
-            -122.32736,
-            47.50274
-          ],
-          [
-            -122.32733,
-            47.50286
-          ],
-          [
-            -122.32726,
-            47.50297
-          ],
-          [
-            -122.32713,
-            47.50306
-          ],
-          [
-            -122.32701,
-            47.50308
-          ],
-          [
-            -122.32688,
-            47.50306
-          ],
-          [
-            -122.32675,
-            47.50297
-          ],
-          [
-            -122.32668,
-            47.50286
-          ],
-          [
-            -122.32666,
-            47.50272
-          ],
-          [
-            -122.3267,
-            47.50259
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798065906000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
     "cause": "Investigating",
     "city": "North Seattle",
     "etrTime": 1798142400000,
@@ -17949,98 +13870,6 @@
       "type": "polygon"
     },
     "startTime": 1798067432000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
-    "cause": "Tree/Vegetation",
-    "city": "South Seattle",
-    "etrTime": 1798112779000,
-    "id": 2275942,
-    "identifier": "231107",
-    "lastUpdatedTime": 1798091286000,
-    "latitude": 47.47084,
-    "longitude": -122.29902,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.29886,
-            47.4706
-          ],
-          [
-            -122.29897,
-            47.47053
-          ],
-          [
-            -122.29909,
-            47.47052
-          ],
-          [
-            -122.29921,
-            47.47055
-          ],
-          [
-            -122.29933,
-            47.47063
-          ],
-          [
-            -122.29939,
-            47.47074
-          ],
-          [
-            -122.29942,
-            47.47086
-          ],
-          [
-            -122.29939,
-            47.47098
-          ],
-          [
-            -122.29933,
-            47.47108
-          ],
-          [
-            -122.29919,
-            47.47117
-          ],
-          [
-            -122.29907,
-            47.47119
-          ],
-          [
-            -122.29895,
-            47.47117
-          ],
-          [
-            -122.29881,
-            47.47108
-          ],
-          [
-            -122.29874,
-            47.47098
-          ],
-          [
-            -122.29872,
-            47.47084
-          ],
-          [
-            -122.29876,
-            47.4707
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798068398000,
     "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
@@ -18231,10 +14060,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798091200000,
+    "etrTime": 1798127760000,
     "id": 2275951,
     "identifier": "231110",
-    "lastUpdatedTime": 1798069687000,
+    "lastUpdatedTime": 1798121165000,
     "latitude": 47.48546,
     "longitude": -122.34971,
     "numPeople": 1,
@@ -18317,6 +14146,7 @@
     },
     "startTime": 1798069056000,
     "state": "WA",
+    "status": "Dispatched",
     "title": "Outage"
   },
   {
@@ -18411,98 +14241,6 @@
     "title": "Outage"
   },
   {
-    "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798092100000,
-    "id": 2275963,
-    "identifier": "231119",
-    "lastUpdatedTime": 1798074966000,
-    "latitude": 47.49157,
-    "longitude": -122.33903,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.33871,
-            47.49127
-          ],
-          [
-            -122.33882,
-            47.49121
-          ],
-          [
-            -122.33894,
-            47.49119
-          ],
-          [
-            -122.33906,
-            47.49122
-          ],
-          [
-            -122.33918,
-            47.49131
-          ],
-          [
-            -122.33925,
-            47.49141
-          ],
-          [
-            -122.33927,
-            47.49153
-          ],
-          [
-            -122.33925,
-            47.49165
-          ],
-          [
-            -122.33918,
-            47.49175
-          ],
-          [
-            -122.33904,
-            47.49185
-          ],
-          [
-            -122.33892,
-            47.49187
-          ],
-          [
-            -122.3388,
-            47.49185
-          ],
-          [
-            -122.33866,
-            47.49175
-          ],
-          [
-            -122.33859,
-            47.49165
-          ],
-          [
-            -122.33857,
-            47.49151
-          ],
-          [
-            -122.33861,
-            47.49137
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798070104000,
-    "state": "WA",
-    "status": "Dispatched",
-    "title": "Outage"
-  },
-  {
     "cause": "Tree/Vegetation",
     "city": "North Seattle",
     "etrTime": 1798142400000,
@@ -18590,97 +14328,6 @@
       "type": "polygon"
     },
     "startTime": 1798070858000,
-    "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Tree/Vegetation",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275983,
-    "identifier": "231135",
-    "lastUpdatedTime": 1798093206000,
-    "latitude": 47.71347,
-    "longitude": -122.34994,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.34977,
-            47.71323
-          ],
-          [
-            -122.34988,
-            47.71316
-          ],
-          [
-            -122.35,
-            47.71315
-          ],
-          [
-            -122.35012,
-            47.71318
-          ],
-          [
-            -122.35024,
-            47.71326
-          ],
-          [
-            -122.35031,
-            47.71337
-          ],
-          [
-            -122.35033,
-            47.71349
-          ],
-          [
-            -122.35031,
-            47.71361
-          ],
-          [
-            -122.35024,
-            47.71371
-          ],
-          [
-            -122.3501,
-            47.7138
-          ],
-          [
-            -122.34998,
-            47.71383
-          ],
-          [
-            -122.34986,
-            47.7138
-          ],
-          [
-            -122.34973,
-            47.71371
-          ],
-          [
-            -122.34966,
-            47.71361
-          ],
-          [
-            -122.34963,
-            47.71347
-          ],
-          [
-            -122.34968,
-            47.71333
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798073353000,
     "state": "WA",
     "title": "Outage"
   },
@@ -18778,101 +14425,10 @@
   {
     "cause": "Tree/Vegetation",
     "city": "North Seattle",
-    "etrTime": 1798142400000,
-    "id": 2275992,
-    "identifier": "231139",
-    "lastUpdatedTime": 1798101607000,
-    "latitude": 47.75377,
-    "longitude": -122.32503,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.32487,
-            47.75352
-          ],
-          [
-            -122.32498,
-            47.75346
-          ],
-          [
-            -122.3251,
-            47.75345
-          ],
-          [
-            -122.32522,
-            47.75348
-          ],
-          [
-            -122.32534,
-            47.75356
-          ],
-          [
-            -122.32541,
-            47.75366
-          ],
-          [
-            -122.32543,
-            47.75378
-          ],
-          [
-            -122.32541,
-            47.7539
-          ],
-          [
-            -122.32534,
-            47.75401
-          ],
-          [
-            -122.3252,
-            47.7541
-          ],
-          [
-            -122.32508,
-            47.75412
-          ],
-          [
-            -122.32496,
-            47.7541
-          ],
-          [
-            -122.32482,
-            47.75401
-          ],
-          [
-            -122.32476,
-            47.7539
-          ],
-          [
-            -122.32473,
-            47.75376
-          ],
-          [
-            -122.32477,
-            47.75363
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798074461000,
-    "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Tree/Vegetation",
-    "city": "North Seattle",
-    "etrTime": 1798142400000,
+    "etrTime": 1798146000000,
     "id": 2276002,
     "identifier": "231150",
-    "lastUpdatedTime": 1798101607000,
+    "lastUpdatedTime": 1798128125000,
     "latitude": 47.77022,
     "longitude": -122.35114,
     "numPeople": 1,
@@ -18961,10 +14517,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798104700000,
+    "etrTime": 1798134300000,
     "id": 2276039,
     "identifier": "231165",
-    "lastUpdatedTime": 1798088046000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.46862,
     "longitude": -122.2929,
     "numPeople": 7,
@@ -19053,10 +14609,10 @@
   {
     "cause": "Investigating",
     "city": "South Seattle",
-    "etrTime": 1798106500000,
+    "etrTime": 1798134300000,
     "id": 2276058,
     "identifier": "231171",
-    "lastUpdatedTime": 1798100166000,
+    "lastUpdatedTime": 1798116366000,
     "latitude": 47.4693,
     "longitude": -122.29277,
     "numPeople": 1,
@@ -19145,10 +14701,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798111000000,
+    "etrTime": 1798146000000,
     "id": 2276072,
     "identifier": "231175",
-    "lastUpdatedTime": 1798089486000,
+    "lastUpdatedTime": 1798128006000,
     "latitude": 47.77228,
     "longitude": -122.3839,
     "numPeople": 1,
@@ -19236,10 +14792,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798111900000,
+    "etrTime": 1798146000000,
     "id": 2276078,
     "identifier": "231177",
-    "lastUpdatedTime": 1798090326000,
+    "lastUpdatedTime": 1798128006000,
     "latitude": 47.75084,
     "longitude": -122.30565,
     "numPeople": 1,
@@ -19330,7 +14886,7 @@
     "etrTime": 1798113700000,
     "id": 2276086,
     "identifier": "231182",
-    "lastUpdatedTime": 1798092126000,
+    "lastUpdatedTime": 1798121526000,
     "latitude": 47.47691,
     "longitude": -122.29298,
     "numPeople": 1,
@@ -19413,107 +14969,16 @@
     },
     "startTime": 1798091635000,
     "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798113700000,
-    "id": 2276088,
-    "identifier": "231183",
-    "lastUpdatedTime": 1798099927000,
-    "latitude": 47.60375,
-    "longitude": -122.28944,
-    "numPeople": 1,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.28922,
-            47.60349
-          ],
-          [
-            -122.28933,
-            47.60343
-          ],
-          [
-            -122.28946,
-            47.60341
-          ],
-          [
-            -122.28957,
-            47.60345
-          ],
-          [
-            -122.28969,
-            47.60353
-          ],
-          [
-            -122.28976,
-            47.60363
-          ],
-          [
-            -122.28978,
-            47.60375
-          ],
-          [
-            -122.28976,
-            47.60387
-          ],
-          [
-            -122.28969,
-            47.60397
-          ],
-          [
-            -122.28955,
-            47.60407
-          ],
-          [
-            -122.28943,
-            47.60409
-          ],
-          [
-            -122.28931,
-            47.60407
-          ],
-          [
-            -122.28918,
-            47.60397
-          ],
-          [
-            -122.28911,
-            47.60387
-          ],
-          [
-            -122.28908,
-            47.60373
-          ],
-          [
-            -122.28913,
-            47.60359
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798091886000,
-    "state": "WA",
     "status": "Dispatched",
     "title": "Outage"
   },
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798114600000,
+    "etrTime": 1798146000000,
     "id": 2276089,
     "identifier": "231185",
-    "lastUpdatedTime": 1798093085000,
+    "lastUpdatedTime": 1798128006000,
     "latitude": 47.75203,
     "longitude": -122.34933,
     "numPeople": 1,
@@ -19601,10 +15066,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798114600000,
+    "etrTime": 1798146000000,
     "id": 2276090,
     "identifier": "231187",
-    "lastUpdatedTime": 1798102568000,
+    "lastUpdatedTime": 1798128006000,
     "latitude": 47.62542,
     "longitude": -122.31782,
     "numPeople": 1,
@@ -19693,10 +15158,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798115500000,
+    "etrTime": 1798146000000,
     "id": 2276092,
     "identifier": "231189",
-    "lastUpdatedTime": 1798093925000,
+    "lastUpdatedTime": 1798128006000,
     "latitude": 47.75094,
     "longitude": -122.31293,
     "numPeople": 1,
@@ -19784,10 +15249,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798130800000,
+    "etrTime": 1798146000000,
     "id": 2276094,
     "identifier": "231190",
-    "lastUpdatedTime": 1798102206000,
+    "lastUpdatedTime": 1798129445000,
     "latitude": 47.64751,
     "longitude": -122.40948,
     "numPeople": 79,
@@ -20091,97 +15556,10 @@
   {
     "cause": "Investigating",
     "city": "North Seattle",
-    "etrTime": 1798116400000,
-    "id": 2276096,
-    "identifier": "231191",
-    "lastUpdatedTime": 1798102568000,
-    "latitude": 47.651,
-    "longitude": -122.40966,
-    "numPeople": 7,
-    "polygons": {
-      "hasM": false,
-      "hasZ": false,
-      "rings": [
-        [
-          [
-            -122.41013,
-            47.65059
-          ],
-          [
-            -122.41032,
-            47.65099
-          ],
-          [
-            -122.41032,
-            47.65112
-          ],
-          [
-            -122.41026,
-            47.65125
-          ],
-          [
-            -122.41017,
-            47.65133
-          ],
-          [
-            -122.40966,
-            47.6516
-          ],
-          [
-            -122.40952,
-            47.65161
-          ],
-          [
-            -122.40937,
-            47.65155
-          ],
-          [
-            -122.4092,
-            47.65137
-          ],
-          [
-            -122.40905,
-            47.65113
-          ],
-          [
-            -122.40899,
-            47.65089
-          ],
-          [
-            -122.40905,
-            47.65069
-          ],
-          [
-            -122.4092,
-            47.65059
-          ],
-          [
-            -122.40983,
-            47.65042
-          ],
-          [
-            -122.41001,
-            47.65046
-          ]
-        ]
-      ],
-      "spatialReference": {
-        "latestWkid": 4326,
-        "wkid": 4326
-      },
-      "type": "polygon"
-    },
-    "startTime": 1798094760000,
-    "state": "WA",
-    "title": "Outage"
-  },
-  {
-    "cause": "Investigating",
-    "city": "North Seattle",
-    "etrTime": 1798117300000,
+    "etrTime": 1798146000000,
     "id": 2276097,
     "identifier": "231192",
-    "lastUpdatedTime": 1798095726000,
+    "lastUpdatedTime": 1798128006000,
     "latitude": 47.77022,
     "longitude": -122.35114,
     "numPeople": 1,
@@ -20359,13 +15737,13 @@
   },
   {
     "cause": "Investigating",
-    "city": "South Seattle",
-    "etrTime": 1798123600000,
-    "id": 2276104,
-    "identifier": "231196",
-    "lastUpdatedTime": 1798102087000,
-    "latitude": 47.60105,
-    "longitude": -122.29008,
+    "city": "North Seattle",
+    "etrTime": 1798146000000,
+    "id": 2276112,
+    "identifier": "231202",
+    "lastUpdatedTime": 1798128006000,
+    "latitude": 47.72625,
+    "longitude": -122.36051,
     "numPeople": 1,
     "polygons": {
       "hasM": false,
@@ -20373,68 +15751,68 @@
       "rings": [
         [
           [
-            -122.28992,
-            47.60081
+            -122.36046,
+            47.72605
           ],
           [
-            -122.29003,
-            47.60075
+            -122.36057,
+            47.72599
           ],
           [
-            -122.29015,
-            47.60073
+            -122.36069,
+            47.72597
           ],
           [
-            -122.29027,
-            47.60076
+            -122.36081,
+            47.726
           ],
           [
-            -122.29039,
-            47.60085
+            -122.36092,
+            47.72609
           ],
           [
-            -122.29046,
-            47.60095
+            -122.36099,
+            47.72619
           ],
           [
-            -122.29048,
-            47.60107
+            -122.36102,
+            47.72631
           ],
           [
-            -122.29046,
-            47.60119
+            -122.36099,
+            47.72643
           ],
           [
-            -122.29039,
-            47.60129
+            -122.36092,
+            47.72653
           ],
           [
-            -122.29025,
-            47.60138
+            -122.36079,
+            47.72662
           ],
           [
-            -122.29013,
-            47.60141
+            -122.36067,
+            47.72665
           ],
           [
-            -122.29001,
-            47.60138
+            -122.36055,
+            47.72662
           ],
           [
-            -122.28987,
-            47.60129
+            -122.36041,
+            47.72653
           ],
           [
-            -122.28981,
-            47.60119
+            -122.36034,
+            47.72643
           ],
           [
-            -122.28978,
-            47.60105
+            -122.36032,
+            47.72629
           ],
           [
-            -122.28982,
-            47.60091
+            -122.36036,
+            47.72615
           ]
         ]
       ],
@@ -20444,9 +15822,1485 @@
       },
       "type": "polygon"
     },
-    "startTime": 1798099814000,
+    "startTime": 1798106376000,
+    "state": "WA",
+    "title": "Outage"
+  },
+  {
+    "cause": "Environmental",
+    "city": "North Seattle",
+    "etrTime": 1798131867000,
+    "id": 2276115,
+    "identifier": "231203",
+    "lastUpdatedTime": 1798113246000,
+    "latitude": 47.69017,
+    "longitude": -122.33991,
+    "numPeople": 192,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.34019,
+            47.68823
+          ],
+          [
+            -122.34034,
+            47.68827
+          ],
+          [
+            -122.34092,
+            47.6887
+          ],
+          [
+            -122.34102,
+            47.68888
+          ],
+          [
+            -122.34109,
+            47.68934
+          ],
+          [
+            -122.34107,
+            47.68938
+          ],
+          [
+            -122.34107,
+            47.68938
+          ],
+          [
+            -122.34108,
+            47.68967
+          ],
+          [
+            -122.34107,
+            47.68969
+          ],
+          [
+            -122.34107,
+            47.6897
+          ],
+          [
+            -122.34107,
+            47.69003
+          ],
+          [
+            -122.34109,
+            47.69003
+          ],
+          [
+            -122.34136,
+            47.69006
+          ],
+          [
+            -122.34139,
+            47.69007
+          ],
+          [
+            -122.34144,
+            47.69005
+          ],
+          [
+            -122.34219,
+            47.68994
+          ],
+          [
+            -122.3425,
+            47.69002
+          ],
+          [
+            -122.34251,
+            47.69001
+          ],
+          [
+            -122.34266,
+            47.68997
+          ],
+          [
+            -122.34365,
+            47.68994
+          ],
+          [
+            -122.34377,
+            47.68997
+          ],
+          [
+            -122.34387,
+            47.69003
+          ],
+          [
+            -122.34395,
+            47.69016
+          ],
+          [
+            -122.34397,
+            47.6904
+          ],
+          [
+            -122.34395,
+            47.69052
+          ],
+          [
+            -122.34386,
+            47.69064
+          ],
+          [
+            -122.34335,
+            47.69106
+          ],
+          [
+            -122.34321,
+            47.69109
+          ],
+          [
+            -122.34292,
+            47.69107
+          ],
+          [
+            -122.34291,
+            47.69106
+          ],
+          [
+            -122.34284,
+            47.69109
+          ],
+          [
+            -122.34169,
+            47.69112
+          ],
+          [
+            -122.34155,
+            47.69109
+          ],
+          [
+            -122.3414,
+            47.69095
+          ],
+          [
+            -122.34138,
+            47.69088
+          ],
+          [
+            -122.34136,
+            47.69095
+          ],
+          [
+            -122.34137,
+            47.69097
+          ],
+          [
+            -122.3414,
+            47.6911
+          ],
+          [
+            -122.34139,
+            47.69131
+          ],
+          [
+            -122.3414,
+            47.69137
+          ],
+          [
+            -122.3414,
+            47.69154
+          ],
+          [
+            -122.34127,
+            47.69173
+          ],
+          [
+            -122.34133,
+            47.69177
+          ],
+          [
+            -122.34139,
+            47.69189
+          ],
+          [
+            -122.34143,
+            47.69205
+          ],
+          [
+            -122.34139,
+            47.69219
+          ],
+          [
+            -122.3413,
+            47.6923
+          ],
+          [
+            -122.34117,
+            47.69236
+          ],
+          [
+            -122.3409,
+            47.69235
+          ],
+          [
+            -122.34078,
+            47.69232
+          ],
+          [
+            -122.34064,
+            47.69219
+          ],
+          [
+            -122.34058,
+            47.69206
+          ],
+          [
+            -122.34058,
+            47.69194
+          ],
+          [
+            -122.34063,
+            47.69183
+          ],
+          [
+            -122.34065,
+            47.69181
+          ],
+          [
+            -122.34044,
+            47.69176
+          ],
+          [
+            -122.3403,
+            47.69168
+          ],
+          [
+            -122.34023,
+            47.69158
+          ],
+          [
+            -122.3402,
+            47.69146
+          ],
+          [
+            -122.34023,
+            47.69134
+          ],
+          [
+            -122.34027,
+            47.69127
+          ],
+          [
+            -122.34026,
+            47.69127
+          ],
+          [
+            -122.34017,
+            47.69113
+          ],
+          [
+            -122.34016,
+            47.691
+          ],
+          [
+            -122.34014,
+            47.69102
+          ],
+          [
+            -122.33996,
+            47.69106
+          ],
+          [
+            -122.33949,
+            47.691
+          ],
+          [
+            -122.33935,
+            47.69092
+          ],
+          [
+            -122.33927,
+            47.69079
+          ],
+          [
+            -122.33927,
+            47.69079
+          ],
+          [
+            -122.33909,
+            47.69096
+          ],
+          [
+            -122.33891,
+            47.69104
+          ],
+          [
+            -122.33875,
+            47.69101
+          ],
+          [
+            -122.33873,
+            47.69099
+          ],
+          [
+            -122.33871,
+            47.691
+          ],
+          [
+            -122.33858,
+            47.69106
+          ],
+          [
+            -122.33843,
+            47.69104
+          ],
+          [
+            -122.33784,
+            47.69081
+          ],
+          [
+            -122.33778,
+            47.69092
+          ],
+          [
+            -122.33758,
+            47.69101
+          ],
+          [
+            -122.33676,
+            47.69102
+          ],
+          [
+            -122.33663,
+            47.69099
+          ],
+          [
+            -122.33653,
+            47.69092
+          ],
+          [
+            -122.33645,
+            47.69076
+          ],
+          [
+            -122.33641,
+            47.69033
+          ],
+          [
+            -122.33643,
+            47.69021
+          ],
+          [
+            -122.3365,
+            47.69009
+          ],
+          [
+            -122.33663,
+            47.69001
+          ],
+          [
+            -122.33712,
+            47.68989
+          ],
+          [
+            -122.3371,
+            47.68986
+          ],
+          [
+            -122.3371,
+            47.68974
+          ],
+          [
+            -122.33714,
+            47.68962
+          ],
+          [
+            -122.33718,
+            47.68956
+          ],
+          [
+            -122.33721,
+            47.68933
+          ],
+          [
+            -122.33718,
+            47.68927
+          ],
+          [
+            -122.33719,
+            47.68902
+          ],
+          [
+            -122.33727,
+            47.68875
+          ],
+          [
+            -122.33733,
+            47.68865
+          ],
+          [
+            -122.33745,
+            47.68857
+          ],
+          [
+            -122.33759,
+            47.68854
+          ],
+          [
+            -122.33772,
+            47.68858
+          ],
+          [
+            -122.33829,
+            47.68891
+          ],
+          [
+            -122.33837,
+            47.68905
+          ],
+          [
+            -122.33837,
+            47.68912
+          ],
+          [
+            -122.33838,
+            47.68914
+          ],
+          [
+            -122.33841,
+            47.6894
+          ],
+          [
+            -122.33837,
+            47.68951
+          ],
+          [
+            -122.33838,
+            47.68954
+          ],
+          [
+            -122.33839,
+            47.68991
+          ],
+          [
+            -122.33845,
+            47.68986
+          ],
+          [
+            -122.33851,
+            47.68953
+          ],
+          [
+            -122.33849,
+            47.68944
+          ],
+          [
+            -122.3385,
+            47.68937
+          ],
+          [
+            -122.33847,
+            47.68925
+          ],
+          [
+            -122.33849,
+            47.68895
+          ],
+          [
+            -122.33855,
+            47.68882
+          ],
+          [
+            -122.33866,
+            47.68873
+          ],
+          [
+            -122.3388,
+            47.6887
+          ],
+          [
+            -122.33944,
+            47.68875
+          ],
+          [
+            -122.33959,
+            47.68881
+          ],
+          [
+            -122.33981,
+            47.68914
+          ],
+          [
+            -122.33984,
+            47.68932
+          ],
+          [
+            -122.33974,
+            47.6895
+          ],
+          [
+            -122.33974,
+            47.68953
+          ],
+          [
+            -122.33978,
+            47.68959
+          ],
+          [
+            -122.33979,
+            47.68974
+          ],
+          [
+            -122.33973,
+            47.68999
+          ],
+          [
+            -122.33973,
+            47.68999
+          ],
+          [
+            -122.33973,
+            47.69
+          ],
+          [
+            -122.33988,
+            47.68999
+          ],
+          [
+            -122.33989,
+            47.68975
+          ],
+          [
+            -122.33987,
+            47.68972
+          ],
+          [
+            -122.33987,
+            47.68942
+          ],
+          [
+            -122.33985,
+            47.68935
+          ],
+          [
+            -122.33988,
+            47.68851
+          ],
+          [
+            -122.33993,
+            47.68837
+          ],
+          [
+            -122.34003,
+            47.68827
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1798109107000,
     "state": "WA",
     "status": "Dispatched",
+    "title": "Outage"
+  },
+  {
+    "cause": "Investigating",
+    "city": "South Seattle",
+    "etrTime": 1798137100000,
+    "id": 2276148,
+    "identifier": "231209",
+    "lastUpdatedTime": 1798115526000,
+    "latitude": 47.52706,
+    "longitude": -122.36021,
+    "numPeople": 1,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.35999,
+            47.5268
+          ],
+          [
+            -122.3601,
+            47.52674
+          ],
+          [
+            -122.36022,
+            47.52672
+          ],
+          [
+            -122.36034,
+            47.52676
+          ],
+          [
+            -122.36046,
+            47.52684
+          ],
+          [
+            -122.36053,
+            47.52694
+          ],
+          [
+            -122.36055,
+            47.52706
+          ],
+          [
+            -122.36053,
+            47.52718
+          ],
+          [
+            -122.36046,
+            47.52728
+          ],
+          [
+            -122.36032,
+            47.52738
+          ],
+          [
+            -122.3602,
+            47.5274
+          ],
+          [
+            -122.36008,
+            47.52738
+          ],
+          [
+            -122.35994,
+            47.52728
+          ],
+          [
+            -122.35988,
+            47.52718
+          ],
+          [
+            -122.35985,
+            47.52704
+          ],
+          [
+            -122.35989,
+            47.5269
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1798114721000,
+    "state": "WA",
+    "title": "Outage"
+  },
+  {
+    "cause": "Investigating",
+    "city": "North Seattle",
+    "etrTime": 1798142500000,
+    "id": 2276166,
+    "identifier": "231214",
+    "lastUpdatedTime": 1798120925000,
+    "latitude": 47.75054,
+    "longitude": -122.30273,
+    "numPeople": 1,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.30246,
+            47.75026
+          ],
+          [
+            -122.30257,
+            47.7502
+          ],
+          [
+            -122.30269,
+            47.75018
+          ],
+          [
+            -122.30281,
+            47.75021
+          ],
+          [
+            -122.30293,
+            47.7503
+          ],
+          [
+            -122.303,
+            47.7504
+          ],
+          [
+            -122.30302,
+            47.75052
+          ],
+          [
+            -122.303,
+            47.75064
+          ],
+          [
+            -122.30293,
+            47.75074
+          ],
+          [
+            -122.30279,
+            47.75083
+          ],
+          [
+            -122.30267,
+            47.75086
+          ],
+          [
+            -122.30255,
+            47.75083
+          ],
+          [
+            -122.30241,
+            47.75074
+          ],
+          [
+            -122.30235,
+            47.75064
+          ],
+          [
+            -122.30232,
+            47.7505
+          ],
+          [
+            -122.30236,
+            47.75036
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1798120325000,
+    "state": "WA",
+    "title": "Outage"
+  },
+  {
+    "cause": "Investigating",
+    "city": "North Seattle",
+    "etrTime": 1798147000000,
+    "id": 2276185,
+    "identifier": "231217",
+    "lastUpdatedTime": 1798125485000,
+    "latitude": 47.62662,
+    "longitude": -122.34256,
+    "numPeople": 1,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.34245,
+            47.6264
+          ],
+          [
+            -122.34256,
+            47.62633
+          ],
+          [
+            -122.34268,
+            47.62632
+          ],
+          [
+            -122.3428,
+            47.62635
+          ],
+          [
+            -122.34292,
+            47.62643
+          ],
+          [
+            -122.34299,
+            47.62654
+          ],
+          [
+            -122.34301,
+            47.62666
+          ],
+          [
+            -122.34299,
+            47.62678
+          ],
+          [
+            -122.34292,
+            47.62688
+          ],
+          [
+            -122.34278,
+            47.62697
+          ],
+          [
+            -122.34266,
+            47.627
+          ],
+          [
+            -122.34254,
+            47.62697
+          ],
+          [
+            -122.3424,
+            47.62688
+          ],
+          [
+            -122.34234,
+            47.62678
+          ],
+          [
+            -122.34231,
+            47.62664
+          ],
+          [
+            -122.34235,
+            47.6265
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1798125342000,
+    "state": "WA",
+    "title": "Outage"
+  },
+  {
+    "cause": "Investigating",
+    "city": "North Seattle",
+    "etrTime": 1798149700000,
+    "id": 2276196,
+    "identifier": "231219",
+    "lastUpdatedTime": 1798128125000,
+    "latitude": 47.76439,
+    "longitude": -122.31227,
+    "numPeople": 1,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.312,
+            47.76411
+          ],
+          [
+            -122.31211,
+            47.76405
+          ],
+          [
+            -122.31223,
+            47.76403
+          ],
+          [
+            -122.31235,
+            47.76406
+          ],
+          [
+            -122.31247,
+            47.76415
+          ],
+          [
+            -122.31254,
+            47.76425
+          ],
+          [
+            -122.31256,
+            47.76437
+          ],
+          [
+            -122.31254,
+            47.76449
+          ],
+          [
+            -122.31247,
+            47.76459
+          ],
+          [
+            -122.31233,
+            47.76468
+          ],
+          [
+            -122.31221,
+            47.76471
+          ],
+          [
+            -122.31209,
+            47.76468
+          ],
+          [
+            -122.31195,
+            47.76459
+          ],
+          [
+            -122.31188,
+            47.76449
+          ],
+          [
+            -122.31186,
+            47.76435
+          ],
+          [
+            -122.3119,
+            47.76421
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1798127632000,
+    "state": "WA",
+    "title": "Outage"
+  },
+  {
+    "cause": "Investigating",
+    "city": "North Seattle",
+    "etrTime": 1798149700000,
+    "id": 2276197,
+    "identifier": "231220",
+    "lastUpdatedTime": 1798128125000,
+    "latitude": 47.76968,
+    "longitude": -122.34886,
+    "numPeople": 1,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.34875,
+            47.76946
+          ],
+          [
+            -122.34886,
+            47.7694
+          ],
+          [
+            -122.34898,
+            47.76938
+          ],
+          [
+            -122.3491,
+            47.76941
+          ],
+          [
+            -122.34922,
+            47.7695
+          ],
+          [
+            -122.34928,
+            47.7696
+          ],
+          [
+            -122.34931,
+            47.76972
+          ],
+          [
+            -122.34928,
+            47.76984
+          ],
+          [
+            -122.34922,
+            47.76994
+          ],
+          [
+            -122.34908,
+            47.77003
+          ],
+          [
+            -122.34896,
+            47.77006
+          ],
+          [
+            -122.34884,
+            47.77003
+          ],
+          [
+            -122.3487,
+            47.76994
+          ],
+          [
+            -122.34863,
+            47.76984
+          ],
+          [
+            -122.34861,
+            47.7697
+          ],
+          [
+            -122.34865,
+            47.76956
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1798127627000,
+    "state": "WA",
+    "title": "Outage"
+  },
+  {
+    "cause": "Tree/Vegetation",
+    "city": "North Seattle",
+    "etrTime": 1798139800000,
+    "id": 2276201,
+    "identifier": "231223",
+    "lastUpdatedTime": 1798130045000,
+    "latitude": 47.74857,
+    "longitude": -122.35408,
+    "numPeople": 7,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.35481,
+            47.74959
+          ],
+          [
+            -122.35289,
+            47.74831
+          ],
+          [
+            -122.35282,
+            47.74821
+          ],
+          [
+            -122.35279,
+            47.74809
+          ],
+          [
+            -122.3528,
+            47.74797
+          ],
+          [
+            -122.35287,
+            47.74786
+          ],
+          [
+            -122.35298,
+            47.74778
+          ],
+          [
+            -122.35312,
+            47.74776
+          ],
+          [
+            -122.35418,
+            47.74784
+          ],
+          [
+            -122.35435,
+            47.74792
+          ],
+          [
+            -122.35529,
+            47.74925
+          ],
+          [
+            -122.35528,
+            47.74943
+          ],
+          [
+            -122.35516,
+            47.74959
+          ],
+          [
+            -122.35498,
+            47.74965
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1797823800000,
+    "state": "WA",
+    "title": "Outage"
+  },
+  {
+    "cause": "Investigating",
+    "city": "South Seattle",
+    "etrTime": 1798150600000,
+    "id": 2276204,
+    "identifier": "231224",
+    "lastUpdatedTime": 1798129085000,
+    "latitude": 47.46445,
+    "longitude": -122.33994,
+    "numPeople": 1,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.33972,
+            47.46419
+          ],
+          [
+            -122.33983,
+            47.46413
+          ],
+          [
+            -122.33995,
+            47.46411
+          ],
+          [
+            -122.34007,
+            47.46414
+          ],
+          [
+            -122.34019,
+            47.46423
+          ],
+          [
+            -122.34026,
+            47.46433
+          ],
+          [
+            -122.34028,
+            47.46445
+          ],
+          [
+            -122.34026,
+            47.46457
+          ],
+          [
+            -122.34019,
+            47.46467
+          ],
+          [
+            -122.34005,
+            47.46476
+          ],
+          [
+            -122.33993,
+            47.46479
+          ],
+          [
+            -122.33981,
+            47.46476
+          ],
+          [
+            -122.33968,
+            47.46467
+          ],
+          [
+            -122.33961,
+            47.46457
+          ],
+          [
+            -122.33958,
+            47.46443
+          ],
+          [
+            -122.33963,
+            47.46429
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1798128288000,
+    "state": "WA",
+    "title": "Outage"
+  },
+  {
+    "cause": "Investigating",
+    "city": "North Seattle",
+    "etrTime": 1798151500000,
+    "id": 2276209,
+    "identifier": "231226",
+    "lastUpdatedTime": 1798129926000,
+    "latitude": 47.74812,
+    "longitude": -122.35326,
+    "numPeople": 1,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.3531,
+            47.74788
+          ],
+          [
+            -122.35321,
+            47.74781
+          ],
+          [
+            -122.35333,
+            47.7478
+          ],
+          [
+            -122.35345,
+            47.74783
+          ],
+          [
+            -122.35357,
+            47.74791
+          ],
+          [
+            -122.35364,
+            47.74802
+          ],
+          [
+            -122.35366,
+            47.74814
+          ],
+          [
+            -122.35364,
+            47.74826
+          ],
+          [
+            -122.35357,
+            47.74836
+          ],
+          [
+            -122.35343,
+            47.74845
+          ],
+          [
+            -122.35331,
+            47.74847
+          ],
+          [
+            -122.35319,
+            47.74845
+          ],
+          [
+            -122.35305,
+            47.74836
+          ],
+          [
+            -122.35299,
+            47.74826
+          ],
+          [
+            -122.35296,
+            47.74812
+          ],
+          [
+            -122.353,
+            47.74798
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1798129383000,
+    "state": "WA",
+    "title": "Outage"
+  },
+  {
+    "cause": "Investigating",
+    "city": "North Seattle",
+    "etrTime": 1798151500000,
+    "id": 2276212,
+    "identifier": "231228",
+    "lastUpdatedTime": 1798129926000,
+    "latitude": 47.75749,
+    "longitude": -122.30521,
+    "numPeople": 1,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.30489,
+            47.75718
+          ],
+          [
+            -122.305,
+            47.75712
+          ],
+          [
+            -122.30512,
+            47.75711
+          ],
+          [
+            -122.30524,
+            47.75714
+          ],
+          [
+            -122.30536,
+            47.75722
+          ],
+          [
+            -122.30543,
+            47.75732
+          ],
+          [
+            -122.30545,
+            47.75744
+          ],
+          [
+            -122.30543,
+            47.75756
+          ],
+          [
+            -122.30536,
+            47.75767
+          ],
+          [
+            -122.30522,
+            47.75776
+          ],
+          [
+            -122.3051,
+            47.75778
+          ],
+          [
+            -122.30498,
+            47.75776
+          ],
+          [
+            -122.30484,
+            47.75767
+          ],
+          [
+            -122.30477,
+            47.75756
+          ],
+          [
+            -122.30475,
+            47.75742
+          ],
+          [
+            -122.30479,
+            47.75729
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1798129567000,
+    "state": "WA",
+    "title": "Outage"
+  },
+  {
+    "cause": "Investigating",
+    "city": "North Seattle",
+    "id": 2276213,
+    "identifier": "231231",
+    "lastUpdatedTime": 1798130166000,
+    "latitude": 47.75377,
+    "longitude": -122.32503,
+    "numPeople": 1,
+    "polygons": {
+      "hasM": false,
+      "hasZ": false,
+      "rings": [
+        [
+          [
+            -122.32487,
+            47.75352
+          ],
+          [
+            -122.32498,
+            47.75346
+          ],
+          [
+            -122.3251,
+            47.75345
+          ],
+          [
+            -122.32522,
+            47.75348
+          ],
+          [
+            -122.32534,
+            47.75356
+          ],
+          [
+            -122.32541,
+            47.75366
+          ],
+          [
+            -122.32543,
+            47.75378
+          ],
+          [
+            -122.32541,
+            47.7539
+          ],
+          [
+            -122.32534,
+            47.75401
+          ],
+          [
+            -122.3252,
+            47.7541
+          ],
+          [
+            -122.32508,
+            47.75412
+          ],
+          [
+            -122.32496,
+            47.7541
+          ],
+          [
+            -122.32482,
+            47.75401
+          ],
+          [
+            -122.32476,
+            47.7539
+          ],
+          [
+            -122.32473,
+            47.75376
+          ],
+          [
+            -122.32477,
+            47.75363
+          ]
+        ]
+      ],
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "type": "polygon"
+    },
+    "startTime": 1798130105000,
+    "state": "WA",
     "title": "Outage"
   }
 ]
